@@ -1,0 +1,9 @@
+=== clock1 2024-04-01T02:05:47.3733764-07:00 ===
+INFO driver_version=2 window=0x3d00000-0x3de9000 max_regs_per_io=1024
+skip 0x00171004 unreadable
+skip 0x00171010 unreadable
+skip 0x00171150 unreadable
+skip 0x00171154 unreadable
+--- readback GCC ---
+READBACK_DONE
+GPUCC_SINGLE_READ_FAILED

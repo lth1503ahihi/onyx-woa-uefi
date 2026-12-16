@@ -1,0 +1,161 @@
+[   498.624717875/       0x24136e41d] 0x00000000103BEECA: Info: battman_pmio_spmi_init: battman_pmio_spmi_init: SPMI Interface Initialized
+[   498.624720218/       0x24136e44a] 0x00000000103C0629: Info: DetectPmicHardware: DetectPmicHardware: Total PMICs detected: 2
+[   498.624721989/       0x24136e46c] 0x00000000103C06A1: Info: InitializePmicFramework: InitializePmicFramework: Charger PMIC Found :: PmicIndex 7, SlaveId = 7, PmicModel= 0x4C 
+[   498.624723760/       0x24136e48e] 0x00000000103C0737: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 74, PeripheralType = 0 initialized
+[   498.624725583/       0x24136e4b2] 0x00000000103C07AF: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 74, PeripheralType = 11 initialized
+[   498.624727302/       0x24136e4d2] 0x00000000103C07D7: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 74, PeripheralType = 12 initialized
+[   498.624729125/       0x24136e4f5] 0x00000000103C0ABA: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 74, PeripheralType = 16 initialized
+[   498.624730895/       0x24136e517] 0x00000000103C0AE2: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 74, PeripheralType = 19 initialized
+[   498.624732718/       0x24136e53b] 0x00000000103C0B2D: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 0 initialized
+[   498.624734385/       0x24136e55b] 0x00000000103C0B64: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 2 initialized
+[   498.624736104/       0x24136e57b] 0x00000000103C0B91: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 3 initialized
+[   498.624737770/       0x24136e59b] 0x00000000103C0BC3: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 4 initialized
+[   498.624739489/       0x24136e5bc] 0x00000000103C0BF0: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 5 initialized
+[   498.624741208/       0x24136e5dd] 0x00000000103C0C27: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 6 initialized
+[   498.624742979/       0x24136e5ff] 0x00000000103C0C59: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 8 initialized
+[   498.624744750/       0x24136e621] 0x00000000103C0C90: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 9 initialized
+[   498.624746468/       0x24136e642] 0x00000000103C0CD1: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 15 initialized
+[   498.624748187/       0x24136e663] 0x00000000103C0D12: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 20 initialized
+[   498.624749958/       0x24136e685] 0x00000000103C0D3F: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 24 initialized
+[   498.624751729/       0x24136e6a7] 0x00000000103C0D62: Info: InitializePeripheralServices: InitializePeripheralServices: PmicModel = 76, PeripheralType = 25 initialized
+[   498.624753239/       0x24136e6c4] 0x00000000103C0D7B: Info: InitializePmicFramework: InitializePmicFramework: PMIC Lib Initialized
+[   498.624754437/       0x24136e6db] 0x00000000103C0E47: Info: battman_msm_gpio_init: gpio handle initialized
+[   498.624755739/       0x24136e6f4] 0x00000000103C0EBA: Info: BattMngr_GpioIrqInit: BattMngr_GpioIrqInit:: success
+[   498.624757093/       0x24136e70e] 0x00000000103C1332: Info: battman_update_boot_reason: OS: 1 Chgr PD Boot Reason type: 0
+[   498.624758447/       0x24136e728] 0x00000000103C7BDA: Info: battman_dt_parse_platform_config: Parsed required plat config status=0
+[   498.624759958/       0x24136e745] 0x00000000103C7C9D: Warn: battman_dt_parse_platform_config: Optional DT property read failed: en-btp
+[   498.624761416/       0x24136e761] 0x00000000103C7DF6: Warn: battman_dt_parse_platform_config: Optional DT property read failed: notify-hlos-thr
+[   498.624762822/       0x24136e77c] 0x00000000103C7F5E: Info: battman_dt_parse_platform_config: Parsed optional plat config
+[   498.624764333/       0x24136e799] 0x00000000103CC8D7: Info: battman_dt_parse_platform_config: Parsed battery error handling config status=0
+[   498.624766052/       0x24136e7ba] 0x00000000103D112A: Info: battman_dt_parse_platform_config: Parsed charger table config status=0
+[   498.624767354/       0x24136e7d3] 0x00000000103D589C: Info: battman_dt_parse_platform_config: Parsed esd config status=0
+[   498.624768812/       0x24136e7ef] 0x00000000103DB9DE: Info: battman_dt_parse_platform_config: Parsed battery authentication config status=0
+[   498.624770270/       0x24136e80c] 0x00000000103E1991: Warn: battman_dt_parse_platform_config: Optional DT property read failed: offmode_cfg
+[   498.624771781/       0x24136e828] 0x00000000103E7B52: Info: battman_dt_parse_charger_config: Parsed required Jeita Config, status=0
+[   498.624773187/       0x24136e843] 0x00000000103E7BDE: Info: battman_dt_parse_charger_config: Parsed optional Jeita config
+[   498.624774593/       0x24136e85e] 0x00000000103EDAAD: Info: battman_dt_parse_charger_config: Parsed required therm thresh config, status=0
+[   498.624776104/       0x24136e87b] 0x00000000103EDAF3: Warn: battman_dt_parse_charger_config: Optional DT property read failed: skin-temp-cfg
+[   498.624777562/       0x24136e897] 0x00000000103EDB34: Warn: battman_dt_parse_charger_config: Optional DT property read failed: smb-temp-cfg
+[   498.624778968/       0x24136e8b3] 0x00000000103EDB52: Info: battman_dt_parse_charger_config: Parsed optional therm thresh config
+[   498.624780375/       0x24136e8ce] 0x00000000103F3D5E: Warn: battman_dt_parse_charger_config: Optional DT property read failed: led_cfg
+[   498.624781833/       0x24136e8e9] 0x00000000103FA3B7: Warn: battman_dt_parse_charger_config: Optional DT property read failed: pl_chg_cfg
+[   498.624783291/       0x24136e906] 0x00000000103FFB98: Info: battman_dt_parse_charger_config: Parsed maintenance charge config status=0
+[   498.624784854/       0x24136e924] 0x00000000104043D5: Info: battman_dt_parse_charger_config: Parsed wireless chg config status=0
+[   498.624786312/       0x24136e940] 0x0000000010409068: Info: battman_dt_parse_charger_config: Parsed required charger detect config status=0
+[   498.624787822/       0x24136e95c] 0x00000000104090DB: Warn: battman_dt_parse_charger_config: Optional DT property read failed: float-cfg
+[   498.624789229/       0x24136e977] 0x00000000104090EF: Info: battman_dt_parse_charger_config: Parsed optional charger detect config
+[   498.624790635/       0x24136e991] 0x000000001040DD38: Info: battman_dt_parse_charger_config: Parsed charger icm config status=0
+[   498.624791937/       0x24136e9ab] 0x000000001041279E: Info: battman_dt_parse_charger_config: Parsed chg idt config status=0
+[   498.624793343/       0x24136e9c6] 0x0000000010417E42: Info: battman_dt_parse_charger_config: Parsed required ufsc config status=0
+[   498.624794750/       0x24136e9e1] 0x0000000010417EE7: Info: battman_dt_parse_charger_config: Parsed optional ufsc config
+[   498.624796156/       0x24136e9fc] 0x000000001041CA31: Info: battman_dt_parse_charger_config: Parsed smb i2c config status=0
+[   498.624797510/       0x24136ea16] 0x0000000010421402: Info: battman_dt_parse_charger_config: Parsed batt health config status=0
+[   498.624798864/       0x24136ea30] 0x0000000010426D22: Info: battman_dt_parse_gauge_config: Parsed gauge config status=0
+[   498.624800166/       0x24136ea49] 0x000000001042BA2E: Info: battman_dt_parse_usbpd_config: Parsed ucsi config status=0
+[   498.624801677/       0x24136ea66] 0x000000001043008D: Info: battman_dt_parse_usbpd_config: Parsed required ucsi connector config status=0
+[   498.624803135/       0x24136ea83] 0x00000000104300F6: Warn: battman_dt_parse_usbpd_config: Optional DT property read failed: misc-cap
+[   498.624804541/       0x24136ea9d] 0x0000000010430105: Info: battman_dt_parse_usbpd_config: Parsed optional ucsi connector config
+[   498.624805843/       0x24136eab6] 0x000000001043411F: Info: battman_dt_parse_usbpd_config: Parsed LPM config status=0
+[   498.624807250/       0x24136ead1] 0x00000000104389FC: Info: battman_dt_parse_usbpd_config: Parsed required PD policies config status=0
+[   498.624808812/       0x24136eaef] 0x0000000010438B6E: Warn: battman_dt_parse_usbpd_config: Optional DT property read failed: en-vdm-tbt3-alt-mode
+[   498.624810375/       0x24136eb0e] 0x0000000010438C3B: Warn: battman_dt_parse_usbpd_config: Optional DT property read failed: en-enterprise-mgmt
+[   498.624811833/       0x24136eb29] 0x0000000010438C53: Info: battman_dt_parse_usbpd_config: Parsed optional PD policies config
+[   498.624813343/       0x24136eb46] 0x000000001043CCC6: Info: battman_dt_parse_usbpd_config: Parsed PD static config status=0
+[   498.624814750/       0x24136eb61] 0x0000000010441373: Info: battman_dt_parse_usbpd_config: Parsed required tcpc config status=0
+[   498.624816156/       0x24136eb7c] 0x00000000104413F5: Warn: battman_dt_parse_usbpd_config: Optional DT property read failed: en-port-cfg-ovr
+[   498.624817510/       0x24136eb96] 0x0000000010441413: Info: battman_dt_parse_usbpd_config: Parsed optional tcpc config
+[   498.624818760/       0x24136ebae] 0x000000001044553C: Info: battman_dt_parse_usbpd_config: Parsed LPD config status=0
+[   498.624820062/       0x24136ebc7] 0x0000000010449C7F: Info: battman_dt_parse_usbpd_config: Parsed VDM config status=0
+[   498.624821468/       0x24136ebe2] 0x000000001044DEBB: Info: battman_dt_parse_xiaomi_config: parsed xm_usbpd_cfg support_reverse_auth: 0
+[   498.624822875/       0x24136ebfd] 0x0000000010451F89: Info: battman_dt_parse_xiaomi_config: parsed xm_lpd_cfg gpio-uart-sleep: 149
+[   498.624824281/       0x24136ec19] 0x0000000010456099: Info: battman_dt_parse_xiaomi_config: parsed support_revchg_cable status=512
+[   498.624825635/       0x24136ec32] 0x0000000010456670: Info: BattMngrDevice_InitContext: BattMngrDevice_InitContext::++
+[   498.624828031/       0x24136ec60] 0x0000000010456746: Info: BattMngrDevice_InitContext: BattMngrDevice_InitContext::SelectPlatform = 3, TestPowerFlag = 0, ChargingHeartBeatTimer = 30000, DischargingHeartBeatTimer = 30000, PollTimer = 0, ChargeTimeoutTimer = 280800
+[   498.624829906/       0x24136ec84] 0x000000001045680E: Info: mca_init_context: mca_init_context: index: 7, slaveid: 7, model: 76
+[   498.624830687/       0x24136ec93] 
+[   499.648676211/       0x24262e0fe] 0x0000000010456E03: Info: mca_xiaom_get_project_info: smem_read success for EFI_PROJECTINFO_PROJECT_INFO_TYPE
+[   499.648678971/       0x24262e133] 0x0000000010456E21: Info: mca_xiaom_get_project_info: mca_xiaom_get_project_info:: project: 7, hw_id: 90000, hw_level: MP, hw_country: CN, hw_version:7.9.0
+[   499.648680846/       0x24262e156] 0x0000000010456EC0: Info: battmngr_tech_aggregator_init: battmngr_tech_aggregator_init::Success, 4 Aggregator created
+[   499.648682513/       0x24262e176] 0x0000000010456F1A: Info: battmngr_tech_aggregator_set_callback: battmngr_tech_aggregator_set_callback:: Handle=3, FuncType=1
+[   499.648684232/       0x24262e197] 0x0000000010456F33: Info: battmngr_tech_aggregator_set_callback: battmngr_tech_aggregator_set_callback:: Handle=0, FuncType=1
+[   499.648685534/       0x24262e1b0] 0x000000001045838A: Info: mca_init_sw: init sw mode=76
+[   499.648686680/       0x24262e1c6] 0x0000000010458AF6: Info: mca_init_bcs: init bcs imode=76
+[   499.648688190/       0x24262e1e3] 0x00000000116B8354: Info: mca_lpd_uart_msm_gpio_init: mca_lpd_uart_msm_gpio_init::gpio_uart_sleep =149
+[   499.648689492/       0x24262e1fc] 0x00000000116B84B7: Info: BattMngrTech_QBG_R1_Init: BattMngrTech_QBG_R1_Init: PmicIndex = 7
+[   499.648690951/       0x24262e218] 0x00000000116B8D3B: Info: BattMngrTech_QBG_R1_Init: BattMngrTech_QBG_R1_Init:: R-sense ibat tenfold scaling: 10
+[   499.648692617/       0x24262e238] 0x00000000121BEF45: Info: PmicTccPlatform_Schg_PDPhy_R1_HW_Init: PmicTccPlatform_Schg_PDPhy_R1_HW_Init::WCD Check, dfp_conn_type=1, plugin=0
+[   499.648694128/       0x24262e255] 0x00000000121C4A60: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 0, new reg value:0
+[   499.648695742/       0x24262e274] 0x00000000121C7417: Info: PmicTccPlatform_Schg_PDPhy_R1_XM_LPD_Init: PmicTccPlatform_Schg_PDPhy_R1_XM_LPD_Init:: LPD initialize successfully
+[   499.648697409/       0x24262e294] 0x00000000121C7467: Info: PmicTccPlatform_Schg_PDPhy_R1_LPD_Init: PmicTccPlatform_Schg_PDPhy_R1_LPD_Init:: LPD initialize successfully
+[   499.648698971/       0x24262e2b2] 0x00000000121D5DC7: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::cid init do not done, set port role drp
+[   499.648700378/       0x24262e2cd] 0x00000000121D82ED: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:0
+[   499.648701888/       0x24262e2ea] 0x00000000121DDDB8: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 1, new reg value:2
+[   499.648703034/       0x24262e300] 0x0000000012278CDD: Info: mca_set_charger_buck_properties: set cp_state: 1
+[   499.648704961/       0x24262e325] 0x00000000122793AC: Info: mca_misc_otg_cfg_int: boost_src=0, gpio_chip_type = 1, ext_boost_pmic_index=0xff, ext_boost_gpio_index=0xff         usb_switch_pmic_index =255, usb_switch_gpio_index = 255
+[   499.648706888/       0x24262e34a] 0x00000000122799C6: Info: mca_misc_cid_cfg_init: mca_misc_cid_cfg_init pm_slaveid =0x7, pm_gpio_index=0x4
+[   499.648708138/       0x24262e363] 0x000000001227A27B: Info: mca_misc_register_cid_irq: mca_misc_register_cid_irq:: status: 0
+[   499.648709388/       0x24262e37a] 0x000000001227A29E: Info: mca_misc_cid_cfg_init: mca_misc_register_cid_irq success
+[   499.648710951/       0x24262e399] 0x0000000012283E96: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648712826/       0x24262e3bc] 0x00000000122841CA: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648714440/       0x24262e3db] 0x0000000012364BD7: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648715742/       0x24262e3f4] 0x00000000123657DA: Info: mca_set_charger_buck_properties: set eu_model 0
+[   499.648716419/       0x24262e401] 
+[   499.648717826/       0x24262e41c] 0x0000000012C2BD45: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648719284/       0x24262e438] 0x00000000132D18B7: Info: ppm_proccess_immediate_command: PPM: SET_NOTIFICATION_ENABLE: NotifyEn=0x8001
+[   499.648720690/       0x24262e453] 0x000000001338E02B: Info: ppm_proccess_immediate_command: PPM: SET_NOTIFICATION_ENABLE: NotifyEn=0xDBE7
+[   499.648722044/       0x24262e46d] 0x0000000013C98601: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   499.648723398/       0x24262e487] 0x0000000013CF9358: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   499.648724909/       0x24262e4a4] 0x0000000013EC3C8F: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648726576/       0x24262e4c4] 0x0000000013F9EB4B: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648728242/       0x24262e4e4] 0x0000000080F9E468: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648729857/       0x24262e503] 0x0000000080FA2ECA: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648731471/       0x24262e522] 0x0000000080FA7C0C: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648732878/       0x24262e53d] 0x0000000080FAAB9B: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   499.648734336/       0x24262e559] 0x0000000080FB04D4: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 0, new reg value:0
+[   499.648736107/       0x24262e57a] 0x0000000081000E47: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648737878/       0x24262e59d] 0x00000000810010B8: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=0, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648739648/       0x24262e5bf] 0x0000000086C292EE: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648741471/       0x24262e5e2] 0x0000000086C295A0: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648743242/       0x24262e604] 0x00000000870EAC7F: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648744805/       0x24262e622] 0x00000000870EBF29: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:0
+[   499.648746367/       0x24262e640] 0x00000000870F1837: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 1, new reg value:2
+[   499.648748034/       0x24262e660] 0x00000000957A7E9D: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648750065/       0x24262e687] 0x000000009580C7C6: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648751836/       0x24262e6a9] 0x000000009580CA46: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=0, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648753555/       0x24262e6cb] 0x00000000958A6817: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=0, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648755117/       0x24262e6e8] 0x00000000958A9625: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   499.648756628/       0x24262e705] 0x00000000958AEF0A: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 0, new reg value:0
+[   499.648758398/       0x24262e727] 0x0000000098E99852: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648760117/       0x24262e748] 0x0000000098E99AD2: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648761888/       0x24262e76a] 0x00000000993FB51A: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648763346/       0x24262e786] 0x00000000993FC7BE: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:0
+[   499.648764857/       0x24262e7a3] 0x00000000994020DA: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 1, new reg value:2
+[   499.648766315/       0x24262e7bf] 0x000000009945B7B8: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   499.648767982/       0x24262e7df] 0x0000000099705DCB: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648769648/       0x24262e7ff] 0x0000000170D558FB: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648771419/       0x24262e821] 0x0000000170D5D334: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   499.648773242/       0x24262e844] 0x0000000170D6215B: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648774701/       0x24262e860] 0x0000000170D6511A: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   499.648776263/       0x24262e87e] 0x0000000170D6AA40: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 0, new reg value:0
+[   499.648777982/       0x24262e89f] 0x0000000170EE6625: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648779753/       0x24262e8c1] 0x0000000170EE689B: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=0, force_cc_toggle =0, cid_init_done_flag =1
+[   499.648781576/       0x24262e8e5] 0x000000017927E963: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   499.648782565/       0x24262e8f7] 
+[   500.672318193/       0x2438ec624] 0x000000017927EBF6: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   500.672320433/       0x2438ec64e] 0x000000017973F73F: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   500.672321787/       0x2438ec669] 0x00000001797409FF: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:0
+[   500.672323402/       0x2438ec687] 0x00000001797462FA: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 1, new reg value:2
+[   500.672325016/       0x2438ec6a6] 0x0000000191E70AFB: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   500.672326735/       0x2438ec6c8] 0x0000000191F2E714: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   500.672328506/       0x2438ec6e9] 0x0000000191F2E98F: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=0, force_cc_toggle =0, cid_init_done_flag =1
+[   500.672330797/       0x2438ec716] 0x0000000191F71B86: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=0, force_cc_toggle =0, cid_init_done_flag =1
+[   500.672332256/       0x2438ec732] 0x0000000191F74975: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   500.672333662/       0x2438ec74c] 0x0000000191F7A26E: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 0, new reg value:0
+[   500.672335329/       0x2438ec76c] 0x0000000196882B7A: Info: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb: PmicTccPlatform_Schg_PDPhy_R1_TypecOrRid_det_Cb::Interrupt Triggered
+[   500.672337047/       0x2438ec78d] 0x0000000196882E03: Info: mca_misc_switch_port_role: mca_misc_switch_port_role::plugin_sts=1, force_cc_toggle =0, cid_init_done_flag =1
+[   500.672338870/       0x2438ec7b0] 0x0000000196B1CC9A: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   500.672340381/       0x2438ec7cd] 0x0000000196B1DF18: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:0
+[   500.672341787/       0x2438ec7e8] 0x0000000196B23816: Info: sdam_usbc_set_wcd_mode: sdam_usbc_set_wcd_mode: Set WCD 2 mode: 1, new reg value:2
+[   500.672343141/       0x2438ec802] 0x0000000196B7D499: Info: sdam_usbc_get_wcd_mode: sdam_usbc_get_wcd_mode: curr wcd sdam reg value:2
+[   500.672344756/       0x2438ec821] 0x0000000196E24DC5: Info: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb: PmicTccPlatform_Schg_PDPhy_R1_CCStChgIrq_Cb::Interrupt Triggered
+[   500.672345485/       0x2438ec82f] 

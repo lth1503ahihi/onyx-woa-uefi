@@ -1,0 +1,89 @@
+[   536.672600543/       0x26cc1bb4f] 0x00000002374A96A2: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672602209/       0x26cc1bb6e] 
+[   536.672603511/       0x26cc1bb87] 0x00000002374A96B1: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672604970/       0x26cc1bba3] 0x00000002374A96C0: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672606480/       0x26cc1bbc0] 0x00000002374A984B: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672608147/       0x26cc1bbe0] 0x00000002374AC6D5: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672609345/       0x26cc1bbf7] 
+[   536.672610491/       0x26cc1bc0d] 0x000000023876991B: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672611636/       0x26cc1bc23] 
+[   536.672612626/       0x26cc1bc36] 0x000000023876992F: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672614032/       0x26cc1bc50] 0x0000000238769939: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672615491/       0x26cc1bc6d] 0x0000000238769A97: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672617053/       0x26cc1bc8b] 0x000000023876C951: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672618303/       0x26cc1bca3] 
+[   536.672619709/       0x26cc1bcbe] 0x0000000239A2996F: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672620803/       0x26cc1bcd3] 
+[   536.672621741/       0x26cc1bce5] 0x0000000239A29983: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672623199/       0x26cc1bd02] 0x0000000239A2998D: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672624657/       0x26cc1bd1d] 0x0000000239A29ADC: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672626584/       0x26cc1bd43] 0x0000000239A2C77C: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672627730/       0x26cc1bd59] 
+[   536.672628928/       0x26cc1bd6f] 0x000000023ACDEBD4: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672629918/       0x26cc1bd82] 
+[   536.672631272/       0x26cc1bd9c] 0x000000023ACE7640: Info: battman_adc_read_pm_specific: battman_adc_read_pm_specific:: read ADC for channel type 2, pmic index: 7, value: 4756
+[   536.672633251/       0x26cc1bdc2] 0x000000023ACEA338: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672634241/       0x26cc1bdd5] 
+[   536.672635803/       0x26cc1bdf3] 0x000000023ACF1559: Info: battman_adc_read_pm_specific: battman_adc_read_pm_specific:: read ADC for channel type 2, pmic index: 7, value: 4755
+[   536.672637626/       0x26cc1be16] 0x000000023ACF436D: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672638616/       0x26cc1be29] 
+[   536.672639657/       0x26cc1be3d] 0x000000023ACF4381: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672641011/       0x26cc1be57] 0x000000023ACF438B: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672642678/       0x26cc1be77] 0x000000023ACF44E4: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672644241/       0x26cc1be95] 0x000000023ACF7308: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672645178/       0x26cc1bea7] 
+[   536.672646532/       0x26cc1bec1] 0x000000023ACFA130: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672647470/       0x26cc1bed3] 
+[   536.672648616/       0x26cc1bee9] 0x000000023ACFCED3: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672649449/       0x26cc1bef9] 
+[   536.672650855/       0x26cc1bf14] 0x000000023AD04140: Info: battman_adc_read_pm_specific: battman_adc_read_pm_specific:: read ADC for channel type 6, pmic index: 7, value: 1403
+[   536.672652886/       0x26cc1bf3b] 0x000000023AD06F59: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672653928/       0x26cc1bf4f] 
+[   536.672655334/       0x26cc1bf6b] 0x000000023AD0E195: Info: battman_adc_read_pm_specific: battman_adc_read_pm_specific:: read ADC for channel type 2, pmic index: 7, value: 4755
+[   536.672657261/       0x26cc1bf8f] 0x000000023AD17403: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672658199/       0x26cc1bfa1] 
+[   536.672659397/       0x26cc1bfb9] 0x000000023AD1A1BA: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672660491/       0x26cc1bfcd] 
+[   536.672661793/       0x26cc1bfe6] 0x000000023BFA99E1: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672662782/       0x26cc1bff9] 
+[   536.672663772/       0x26cc1c00c] 0x000000023BFA99F5: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672665282/       0x26cc1c029] 0x000000023BFA99FF: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672666741/       0x26cc1c045] 0x000000023BFA9B58: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672668355/       0x26cc1c064] 0x000000023BFAC7B4: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672669449/       0x26cc1c079] 
+[   536.672670595/       0x26cc1c08f] 0x000000023C05070A: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672671532/       0x26cc1c0a1] 
+[   536.672672626/       0x26cc1c0b6] 0x000000023C050877: Info: mca_get_charger_buck_properties: get pmic pack vbat is 4360
+[   536.672673511/       0x26cc1c0c7] 
+[   536.672674814/       0x26cc1c0e0] 0x000000023C053503: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672675803/       0x26cc1c0f4] 
+[   536.672676897/       0x26cc1c108] 0x000000023C053679: Info: mca_get_charger_buck_properties: get pmic pack ibat is -1149
+[   536.672678147/       0x26cc1c120] 
+[   536.672679397/       0x26cc1c138] 0x000000023C0564F2: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672680178/       0x26cc1c147] 
+[   536.672681272/       0x26cc1c15c] 0x000000023C05DC78: Info: mca_get_charger_buck_properties: get pmic pack tbat is 33
+[   536.672682001/       0x26cc1c16a] 
+[   536.672683199/       0x26cc1c181] 0x000000023C0C5BF9: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672684032/       0x26cc1c191] 
+[   536.672685230/       0x26cc1c1a8] 0x000000023D269A1F: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672686064/       0x26cc1c1b8] 
+[   536.672687105/       0x26cc1c1cc] 0x000000023D269A2E: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672688459/       0x26cc1c1e6] 0x000000023D269A3D: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672690074/       0x26cc1c205] 0x000000023D269B9B: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672691741/       0x26cc1c226] 0x000000023D26C83F: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672692782/       0x26cc1c239] 
+[   536.672694136/       0x26cc1c253] 0x000000023E529AD6: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672694970/       0x26cc1c263] 
+[   536.672696064/       0x26cc1c278] 0x000000023E529AE5: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672697470/       0x26cc1c293] 0x000000023E529AEF: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672698980/       0x26cc1c2b0] 0x000000023E529C52: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672700491/       0x26cc1c2ce] 0x000000023E52CAF7: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672701480/       0x26cc1c2e0] 
+[   536.672702678/       0x26cc1c2f7] 0x000000023F7E91C3: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672703407/       0x26cc1c305] 
+[   536.672704397/       0x26cc1c318] 0x000000023F7E91D7: Info: dpm_get_conn_partner_type: ConnectPartnerType: 1
+[   536.672705595/       0x26cc1c32f] 0x000000023F7E91E1: Info: dpm_get_conn_partner_flag_usb: ConnPartnerFlagUSB: 1
+[   536.672706949/       0x26cc1c349] 0x000000023F7E933E: Info: typec_get_cc_status: typec_get_cc_status:: CcStatus: a3, attach: 1
+[   536.672708355/       0x26cc1c364] 0x000000023F7EBFEA: Info: mca_glink_process_rx_data: evt_buf->msg_owner is 800a, evt_buf->opcode is 1
+[   536.672709084/       0x26cc1c372] 
+[   536.672709605/       0x26cc1c37d] 

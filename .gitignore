@@ -1,0 +1,11 @@
+# Large raw disk images / install media / verified backup are kept local.
+# They exceed GitHub's 100 MB per-file limit (the whole project is ~62 GiB).
+/iso/
+/out/win.img
+/out/win.simg
+/out/backup-current-20261216-023138/
+/out/esp*.img
+
+# Local Python caches
+__pycache__/
+*.pyc

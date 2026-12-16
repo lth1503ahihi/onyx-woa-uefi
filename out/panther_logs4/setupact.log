@@ -1,0 +1,682 @@
+﻿2024-04-01 00:46:19, Info                  IBS    ------------------------------------------------
+2024-04-01 00:46:19, Info       [0x0601c1] IBS    InstallWindows:Install Path = C:\Windows\system32\oobe
+2024-04-01 00:46:19, Info       [0x0601c2] IBS    InstallWindows:Setup Phase = 4
+2024-04-01 00:46:19, Info       [0x0606cc] IBS    LogBootDeviceInfo:The firmware boot device ARC path is [multi(0)disk(0)rdisk(0)partition(35)] and NT path is [\Device\Harddisk0\Partition35].
+2024-04-01 00:46:19, Info       [0x0606cc] IBS    LogBootDeviceInfo:The system boot device ARC path is [multi(0)disk(0)rdisk(0)partition(36)] and NT path is [\Device\Harddisk0\Partition36].
+2024-04-01 00:46:19, Info                         [setup.exe] OrchestrateUpdateImageState: Updating image state from [IMAGE_STATE_GENERALIZE_RESEAL_TO_OOBE] --> [IMAGE_STATE_UNDEPLOYABLE]
+2024-04-01 00:46:19, Info       [0x0601ee] IBS    PrepareSetupForFirstBootPhase:Working directory is [C:\Windows\Panther]; we are starting an installation
+2024-04-01 00:46:19, Info                  IBS    PrepareSetupForFirstBootPhase:Passed drive-letter assignment sanity check.
+2024-04-01 00:46:19, Info       [0x0601cc] IBS    InstallWindows:Performing a new install from first boot phase. Working directory = C:\Windows\Panther
+2024-04-01 00:46:19, Info       [0x0601ce] IBS    Setup has started phase 4 at 2024-04-01 00:46:19
+2024-04-01 00:46:19, Info       [0x0601cf] IBS    Install source is C:\Windows\system32\oobe
+2024-04-01 00:46:19, Info       [0x0601d0] IBS    Build version is 10.0.26100.3624 (WinBuild.160101.0800)
+2024-04-01 00:46:19, Info       [0x064042] IBSLIB CreateSetupBlackboard:Creating new blackboard path is [C:\Windows\Panther\SetupInfo] Setup phase is [4]
+2024-04-01 00:46:19, Info       [0x090008] PANTHR CBlackboard::Open: C:\Windows\Panther\SetupInfo succeeded.
+2024-04-01 00:46:19, Info       [0x064043] IBSLIB CreateSetupBlackboard:Successfully created/opened Setup black board path is [C:\Windows\Panther\SetupInfo]
+2024-04-01 00:46:19, Info                  IBS    InstallWindows:No UI language from a previous boot was found on the blackboard. Using selected language [].
+2024-04-01 00:46:19, Info                  IBS    InstallWindows:Setup architecture is [ARM64]
+2024-04-01 00:46:19, Info       [0x0601d5] IBS    InstallWindows:Starting with Empty Queue. Setup Phase = 4
+2024-04-01 00:46:19, Info                  PANTHR InitializedCriticalSection for pExecQueue->csLock;
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ScenarioDetect in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Engine in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Internal in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ErrorHandler in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Diagnostic in diagnostic.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Unattend in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ParseCommandLine in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Ems  in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module PrepareInstallDrive in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module TempDrive in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module CopySetupFiles in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module BootPrep in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module BootEntries in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module CopyPrivates in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ProductKey in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ComputerName in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module License in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module DiskInformation in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module FixBBPaths in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module DiskConfig in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module StorageConfig in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module CreatePageFile in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Imaging in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module CopyImages in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module DeployImages in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module DiskSpace in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Completion in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module MountDev in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Cmi in cmisetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module SystemRestore in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module FirstBootCleanup in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module RestartModule in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ExternalDrivers in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module CBS in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module SkuAssembly in cmisetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module LanguagePack in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info                         Module_Init_HWRequirements:Trying to validate HW requirements.
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module HWRequirementsCheck in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module ConfigSet in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module UnattendImgInstall in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module CFGOfflineImage in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info                         PnPIBS: Initializing the PnP IBS Module ...
+2024-04-01 00:46:19, Info                         PnPIBS: Successfully initialized the PnP IBS Module.
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module PnP IBS module in pnpibs.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Compliance in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Rollback in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Locale in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Source media module in winsetup.dll
+2024-04-01 00:46:19, Info       [0x060359] IBS    Callback_ScenarioDetect:Setup is starting from [4] phase 
+2024-04-01 00:46:19, Info                  IBS    Callback_BootEnvironmentDetect:FirmwareType 2.
+2024-04-01 00:46:19, Info                  IBS    Callback_BootEnvironmentDetect: Detected boot environment: EFI
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module OnlineUI in win32ui.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module OnlineProgress in spprgrss.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module OnlineSettings in winsetup.dll
+2024-04-01 00:46:19, Info                  PANTHR InitializeModule: Initializing ExecQueue->csLock;
+2024-04-01 00:46:19, Info       [0x0601a4] IBS    LoadWorkerModules:Successfully added worker module Sysprep in winsetup.dll
+2024-04-01 00:46:19, Info       [0x060004] IBS    Callback_UpdateDrivePathsOnBB:No need to update the blackboard paths.
+2024-04-01 00:46:19, Info       [0x070035] DIAG   CallBack_DiagnosticDataGeneration: Called with notification for Initialization
+2024-04-01 00:46:19, Info                  DIAG   CallBack_DiagnosticDataGeneration: Setup was started from Phase 4. Disabling Diagnostics [DiagnosticDataGeneration] in this scenario
+2024-04-01 00:46:19, Info       [0x060258] IBS    GenerateName: Failed to read the Key UserData\FullName\Value from Blackboard defaulting to WIN
+2024-04-01 00:46:19, Info       [0x060259] IBS    GenerateName: Failed to read the Key UserData\OrgName\Value from Blackboard
+2024-04-01 00:46:19, Info       [0x06025d] IBS    Callback_ComputerName_Validate:Computer name is WIN-4DCKMR0PMU9
+2024-04-01 00:46:19, Info       [0x06025a] IBS    Callback_ComputerName_Generate:Computer name [WIN-4DCKMR0PMU9] is valid.
+2024-04-01 00:46:19, Info                         [setup.exe] OrchestrateSetComputerName: Computer name set to WIN-4DCKMR0PMU9
+2024-04-01 00:46:19, Info       [0x070035] DIAG   CallBack_DiagnosticDataGeneration: Called with notification for Initialization
+2024-04-01 00:46:19, Info                  DIAG   CallBack_DiagnosticDataGeneration: Setup was started from Phase 4. Disabling Diagnostics [DiagnosticDataGeneration] in this scenario
+2024-04-01 00:46:19, Info                  SYSPRP Callback_Specialize: Enter.
+2024-04-01 00:46:19, Error                 CONX   ApphelpDebug: ERROR,ApphelpChpeModSettingsFromQueryResult,893,SdbQueryResults was null or not the correct size.
+
+2024-04-01 00:46:19, Info                         RunSecInit: Successfully launched secinit.exe. Program files dir is [C:\Program Files (x86)]
+2024-04-01 00:46:19, Info                         Waiting for SAM service...
+2024-04-01 00:46:19, Info                         Processing security template C:\Windows\inf\defltbase.inf for clean install...
+2024-04-01 00:46:21, Info                         Processing security template succeeded
+2024-04-01 00:46:21, Info                  SYSPRP Callback_Specialize: Current State: [4]
+2024-04-01 00:46:21, Info                  SYSPRP Callback_Specialize: Attempting to specialize image
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::CreateSession: Successfully created instance with action file C:\Windows\System32\Sysprep\ActionFiles\Specialize.xml, and mode <null>
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::Execute: Beginning action execution from C:\Windows\System32\Sysprep\ActionFiles\Specialize.xml
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::CreateXPathForSelection: Sysprep mode in registry is <null>
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::CreateXPathForSelection: Processor architecture in registry is ARM64
+2024-04-01 00:46:21, Info                  SYSPRP After sorting, components will be excuted in the following order:
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-WofUtil, Order: 128
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Sysprep-SpOpk, Order: 256
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Restore-ACL-CmdLine, Order: 512
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Fault-Tolerant-Heap-Core, Order: 1024
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-PnpSysprep, Order: 1280
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Syssetup, Order: 1408
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Security-Security Configuration Engine Client, Order: 1536
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-TerminalServices-RemoteConnectionManager, Order: 1792
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-TerminalServices-LocalSessionManager, Order: 2048
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Power-Sysprep, Order: 2304
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-TerminalServices-ClientActiveXCore, Order: 2560
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-AppX-Sysprep, Order: 3328
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Resource-Exhaustion-Detector-Core, Order: 3584
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-IE-Sysprep, Order: 3840
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Cryptography, Order: 4352
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Sysprep-SpBcd, Order: 4608
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-COM-DTC-Runtime, Order: 4864
+2024-04-01 00:46:21, Info                  SYSPRP   Name: StartupApp-Task-Data, Order: 5376
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-WinRE-RecoveryAgent, Order: 6656
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-TIScavengeTask, Order: 6912
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-ServicingStack, Order: 7168
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Provisioning-Sysprep, Order: 7424
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-HypervisorEnforcedCodeIntegrity-Sysprep, Order: 7680
+2024-04-01 00:46:21, Info                  SYSPRP   Name: Microsoft-Windows-Setup-Unattend, Order: 8192
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'Sysprep_Online_Specialize_Opk' from C:\Windows\System32\spopk.dll
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'Sysprep_Online_Specialize_Opk' from C:\Windows\System32\spopk.dll
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-Sysprep-SpOpk when running online
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-Restore-ACL-CmdLine when running online
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'DDACLSys_Specialize' from C:\Windows\System32\DDACLSys.dll
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'DDACLSys_Specialize' from C:\Windows\System32\DDACLSys.dll
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-Fault-Tolerant-Heap-Core when running online
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'FthSysprepSpecialize' from C:\Windows\System32\fthsvc.dll
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'FthSysprepSpecialize' from C:\Windows\System32\fthsvc.dll
+2024-04-01 00:46:21, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-PnpSysprep when running online
+2024-04-01 00:46:21, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'Sysprep_Specialize_Pnp' from C:\Windows\System32\sppnp.dll
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Sysprep_Specialize_Pnp: Enter
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Created progress thread.
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Creating device install status thread.
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Waiting for device install status thread to exit.
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Locking down driver files.
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Finished locking down driver files.
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Removing phantom devices.
+2024-04-01 00:46:21, Info                  SYSPRP SPPNP: Finished removing phantom devices.
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: No driver package signatures to update.
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Installing devices.
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Making sure system services have been started.
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:22, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:23, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:23, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:23, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:23, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:23, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:23, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:24, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:24, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:24, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:24, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:24, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:24, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:25, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:25, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:25, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:26, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:26, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:26, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:26, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:26, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:26, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:27, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:27, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:27, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:27, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:27, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:27, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:27, Info                  CBS    TI: --- Initializing Trusted Installer ---
+2024-04-01 00:46:27, Info                  CBS    TI: Last boot time: 2024-04-01 00:45:55.867
+2024-04-01 00:46:27, Info                  CBS    Starting TrustedInstaller initialization.
+2024-04-01 00:46:27, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:4
+2024-04-01 00:46:27, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:5
+2024-04-01 00:46:27, Info                  CBS    Lock: New lock added: WinlogonNotifyLock, level: 8, total lock:6
+2024-04-01 00:46:27, Info                  CBS    Ending TrustedInstaller initialization.
+2024-04-01 00:46:27, Info                  CBS    Starting the TrustedInstaller main loop.
+2024-04-01 00:46:27, Info                  CBS    Running under Setup's First boot, setting idle time to 30 minutes
+2024-04-01 00:46:27, Info                  CBS    TrustedInstaller service starts successfully.
+2024-04-01 00:46:27, Info                  CBS    Setup in progress, aborting startup processing checks. Will allow logon if asked by Winlogon.
+2024-04-01 00:46:27, Info                  CBS    Winlogon: Running under Setup
+2024-04-01 00:46:27, Info                  CBS    Winlogon: Registering for CreateSession notifications
+2024-04-01 00:46:27, Info                  CBS    Winlogon: Loading SysNotify DLL
+2024-04-01 00:46:27, Info                  CBS    Winlogon: Starting notify server 
+2024-04-01 00:46:27, Info                  CBS    Startup processing thread terminated normally
+2024-04-01 00:46:27, Info                  CBS    TI: Startup Processing completes, release startup processing lock.
+2024-04-01 00:46:28, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:28, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:28, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:28, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:28, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:28, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:29, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:29, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:29, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:29, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:29, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:29, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:30, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:30, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:30, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:31, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:31, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:31, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:31, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:31, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:31, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:32, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:32, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:32, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:32, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:32, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:32, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:33, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:33, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:33, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:33, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:33, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:33, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:34, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:34, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:34, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:34, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:34, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:34, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:35, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:35, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:35, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:35, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:35, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:35, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:36, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:36, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:36, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:36, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:36, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:36, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:37, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:37, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:37, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:37, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:37, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:37, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:38, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:38, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:38, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:38, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:38, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:38, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:39, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:39, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:39, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:40, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:40, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:40, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:40, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:40, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:40, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:41, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:41, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:41, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:41, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:41, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:41, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:42, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:42, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:42, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:42, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:42, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:42, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:43, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:43, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:43, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:44, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:44, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:44, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:44, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:44, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:44, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:45, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:45, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:45, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:45, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:45, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:45, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:46, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:46, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:46, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:46, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:46, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:46, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:47, Info                  SYSPRP SPPNP: System services have been started.
+2024-04-01 00:46:47, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:47, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:47, Info                  SYSPRP SPPNP: Status worker: Waiting for device installation to start...
+2024-04-01 00:46:47, Info                  SYSPRP SPPNP: Waiting for pending device installs.
+2024-04-01 00:46:48, Info                  SYSPRP SPPNP: Status: Starting...
+2024-04-01 00:46:48, Info                  SYSPRP SPPNP: Status: Total = 0, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:48, Info                  SYSPRP SPPNP: Status: Active
+2024-04-01 00:46:48, Info                  SYSPRP SPPNP: Status: Total = 1, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:48, Info                  SYSPRP SPPNP: Status: Active
+2024-04-01 00:46:48, Info                  SYSPRP SPPNP: Status: Total = 2, Complete = 0, Progress = 0% (0%)
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Completed pending device installs.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Alerting progress thread.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Devices pre-configured: 164
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Devices pre-installed: 0
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Devices need install: 1
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Devices configured: 2
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Devices installed: 0
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Devices non-present: 0
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Device installation completed.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: No device state migrated.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Removing unneeded PNF files.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Gathering installed driver INFs.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Status: End
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Status: Total = -1, Complete = -1, Progress = 100% (100%)
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Alerting device install status thread.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Finished gathering installed driver INFs.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Skipped deleting file kdnic.PNF.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Finished removing unneeded PNF files.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Installing primitive drivers.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Waiting for progress thread to exit.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Finished waiting for device install status.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Progress thread exited.
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP: Sysprep_Specialize_Pnp: Exit
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'Sysprep_Specialize_Pnp' from C:\Windows\System32\sppnp.dll
+2024-04-01 00:46:50, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-Syssetup when running online
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'Sysprep_Specialize_Pnp_Compat' from C:\Windows\System32\syssetup.dll
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP_COMPAT: Need to ensure system services are running...
+2024-04-01 00:46:50, Info                  SYSPRP SPPNP_COMPAT: System services started successfully.
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'Sysprep_Specialize_Pnp_Compat' from C:\Windows\System32\syssetup.dll
+2024-04-01 00:46:50, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-Security-Security Configuration Engine Client when running online
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'SceSysPrep' from C:\Windows\System32\scecli.dll
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'SceSysPrep' from C:\Windows\System32\scecli.dll
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'LSMSysPrepRestoreOnline' from C:\Windows\System32\setup\tssysprep.dll
+2024-04-01 00:46:50, Info                  SYSPRP Entering LSMSysPrepRestoreOnline
+2024-04-01 00:46:50, Info                  SYSPRP bOfflineRan is FALSE
+2024-04-01 00:46:50, Info                  SYSPRP ResetTSRDSAppXKeys...
+2024-04-01 00:46:50, Info                  SYSPRP ResetTSRDSAppXKeys deleted AUINSTALLAGENT_REG_STAGINGINPROGRESS succeeded
+2024-04-01 00:46:50, Info                  SYSPRP ResetTSRDSAppXKeys status 0x00000000
+2024-04-01 00:46:50, Info                  SYSPRP Leaving LSMSysPrepRestoreOnline, status 0x00000000
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'LSMSysPrepRestoreOnline' from C:\Windows\System32\setup\tssysprep.dll
+2024-04-01 00:46:50, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-TerminalServices-LocalSessionManager when running online
+2024-04-01 00:46:50, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-Power-Sysprep when running online
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'PowerCustomizePlatformPowerSettingsOnline' from C:\Windows\System32\posetup.dll
+2024-04-01 00:46:50, Info                  SYSPRP PowerCustomizePlatformPowerSettingsOnline enter
+2024-04-01 00:46:50, Info                  SYSPRP Invoking PowerReplaceDefaultPowerSchemes
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupMandatoryPowerSettingsCustomization calling EnumPowerSetting/EnumCsBatSaverActionCallback
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupMandatoryPowerSettingsCustomization exit
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupRestoreCustomizedPowerSettings enter
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupRestoreCustomizedPowerSettings, Error = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSettings enter
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizeCriticalBatteryAction, Action = 3
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSetting, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizeCriticalBatteryAction calling PoSetupCustomizePowerSetting for ALL_PLANS_AC, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSetting, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizeCriticalBatteryAction calling PoSetupCustomizePowerSetting for ALL_PLANS_DC, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizeClientHibernatePolicies exit
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupPortableWorkspaceHibernatePolicy, Portable = 0, Allowed (result) = 1
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupSetHibernateEnable, Enable = 1
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupSetHibernateEnable, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupSetupAggressiveStandby
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupSetupEventProcessor enter
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSetting, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSetting, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupWriteDefaultIndex, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSetting, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizeNetworkSettings, AoAc = 1
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizeNetworkSettings, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PoSetupCustomizePowerSettings, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP PowerCustomizePlatformPowerSettingsOnline, Result = 0
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'PowerCustomizePlatformPowerSettingsOnline' from C:\Windows\System32\posetup.dll
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'RdpSysPrepRestoreOnline' from C:\Windows\System32\setup\tssysprep.dll
+2024-04-01 00:46:50, Info                  SYSPRP Entering RdpSysPrepRestoreOnline, bOffLineRan is 0
+2024-04-01 00:46:50, Info                  SYSPRP Leaving RdpSysPrepRestore, err = 0x00000000
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Successfully executed 'RdpSysPrepRestoreOnline' from C:\Windows\System32\setup\tssysprep.dll
+2024-04-01 00:46:50, Info                  SYSPRP SysprepSession::ExecuteInternal: Skipping offline-capable module of Microsoft-Windows-TerminalServices-ClientActiveXCore when running online
+2024-04-01 00:46:50, Info                  SYSPRP ActionPlatform::LaunchModule: Executing method 'AppxSysprepSpecializeOnline' from C:\Windows\System32\AppxSysprep.dll
+2024-04-01 00:46:50, Info                  SYSPRP Entering AppxSysprepSpecializeOnline.
+2024-04-01 00:46:50, Info                  SYSPRP AppxSysprepSpecializeOnline invoked during an clean OS install. It will clean up UpdatedApplications key.
+2024-04-01 00:46:50, Info                  SYSPRP AppxSysprepSpecializeOnline CleanupUpdatedApplicationsKey() result: 0x0.
+2024-04-01 00:46:50, Warning               SYSPRP DetermineIfReRegisterOnUpgrade: setupApplicationsKey.Open() failed 0x80070002, assuming Yes
+2024-04-01 00:46:50, Info                  SYSPRP IsOSUpgradeWithNoReRegister: 0
+2024-04-01 00:46:50, Info                  SYSPRP !IsOSUpgradeWithNoReRegister: Loading AppxDeploymentClient.dll
+2024-04-01 00:46:50, Info                  SYSPRP NTFS Journaling already enabled.
+2024-04-01 00:46:50, Info                  SYSPRP AppxSysprepSpecializeOnline invoked during an OSUpgrade from an older system. Processing Deployment work.
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Clipchamp.Clipchamp_4.3.10120.0_arm64__yxz26nhyzhsrt\AppxManifest.xml to appxalluserstore Staged key Clipchamp.Clipchamp_yxz26nhyzhsrt\Clipchamp.Clipchamp_4.3.10120.0_arm64__yxz26nhyzhsrt 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Clipchamp.Clipchamp_4.3.10120.0_neutral_split.scale-100_yxz26nhyzhsrt\AppxManifest.xml to appxalluserstore Staged key Clipchamp.Clipchamp_yxz26nhyzhsrt\Clipchamp.Clipchamp_4.3.10120.0_neutral_split.scale-100_yxz26nhyzhsrt 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Clipchamp.Clipchamp_4.3.10120.0_neutral_split.scale-125_yxz26nhyzhsrt\AppxManifest.xml to appxalluserstore Staged key Clipchamp.Clipchamp_yxz26nhyzhsrt\Clipchamp.Clipchamp_4.3.10120.0_neutral_split.scale-125_yxz26nhyzhsrt 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Clipchamp.Clipchamp_4.3.10120.0_neutral_~_yxz26nhyzhsrt\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Clipchamp.Clipchamp_yxz26nhyzhsrt\Clipchamp.Clipchamp_4.3.10120.0_neutral_~_yxz26nhyzhsrt 
+2024-04-01 00:46:50, Warning               SYSPRP Ignoring folder Deleted because could not convert to family name
+2024-04-01 00:46:50, Warning               SYSPRP Ignoring folder Merged because could not convert to family name
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ApplicationCompatibilityEnhancements_1.2401.10.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ApplicationCompatibilityEnhancements_8wekyb3d8bbwe\Microsoft.ApplicationCompatibilityEnhancements_1.2401.10.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ApplicationCompatibilityEnhancements_1.2401.10.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.ApplicationCompatibilityEnhancements_8wekyb3d8bbwe\Microsoft.ApplicationCompatibilityEnhancements_1.2401.10.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.AV1VideoExtension_1.3.20.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.AV1VideoExtension_8wekyb3d8bbwe\Microsoft.AV1VideoExtension_1.3.20.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.AV1VideoExtension_1.3.20.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.AV1VideoExtension_8wekyb3d8bbwe\Microsoft.AV1VideoExtension_1.3.20.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.AVCEncoderVideoExtension_1.1.17.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.AVCEncoderVideoExtension_8wekyb3d8bbwe\Microsoft.AVCEncoderVideoExtension_1.1.17.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.AVCEncoderVideoExtension_1.1.17.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.AVCEncoderVideoExtension_8wekyb3d8bbwe\Microsoft.AVCEncoderVideoExtension_1.1.17.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingNews_1.0.2.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingNews_8wekyb3d8bbwe\Microsoft.BingNews_1.0.2.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingNews_1.0.2.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingNews_8wekyb3d8bbwe\Microsoft.BingNews_1.0.2.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingNews_1.0.2.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingNews_8wekyb3d8bbwe\Microsoft.BingNews_1.0.2.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingNews_4.1.24002.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.BingNews_8wekyb3d8bbwe\Microsoft.BingNews_4.1.24002.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingSearch_1.1.33.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingSearch_8wekyb3d8bbwe\Microsoft.BingSearch_1.1.33.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingSearch_1.1.33.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingSearch_8wekyb3d8bbwe\Microsoft.BingSearch_1.1.33.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingSearch_1.1.33.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingSearch_8wekyb3d8bbwe\Microsoft.BingSearch_1.1.33.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingSearch_2022.1.33.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.BingSearch_8wekyb3d8bbwe\Microsoft.BingSearch_2022.1.33.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingWeather_3.2.10.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingWeather_8wekyb3d8bbwe\Microsoft.BingWeather_3.2.10.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingWeather_3.2.10.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingWeather_8wekyb3d8bbwe\Microsoft.BingWeather_3.2.10.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingWeather_3.2.10.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.BingWeather_8wekyb3d8bbwe\Microsoft.BingWeather_3.2.10.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.BingWeather_4.54.63017.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.BingWeather_8wekyb3d8bbwe\Microsoft.BingWeather_4.54.63017.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.DesktopAppInstaller_1.24.25199.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\Microsoft.DesktopAppInstaller_1.24.25199.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.DesktopAppInstaller_2024.1108.1842.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\Microsoft.DesktopAppInstaller_2024.1108.1842.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.GetHelp_10.2407.22193.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.GetHelp_8wekyb3d8bbwe\Microsoft.GetHelp_10.2407.22193.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.GetHelp_10.2407.22193.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.GetHelp_8wekyb3d8bbwe\Microsoft.GetHelp_10.2407.22193.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.GetHelp_10.2407.22193.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.GetHelp_8wekyb3d8bbwe\Microsoft.GetHelp_10.2407.22193.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.GetHelp_10.2407.22193.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.GetHelp_8wekyb3d8bbwe\Microsoft.GetHelp_10.2407.22193.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.HEIFImageExtension_1.2.20.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.HEIFImageExtension_8wekyb3d8bbwe\Microsoft.HEIFImageExtension_1.2.20.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.HEIFImageExtension_1.2.20.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.HEIFImageExtension_8wekyb3d8bbwe\Microsoft.HEIFImageExtension_1.2.20.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.HEVCVideoExtension_2.4.13.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.HEVCVideoExtension_8wekyb3d8bbwe\Microsoft.HEVCVideoExtension_2.4.13.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.HEVCVideoExtension_2.4.13.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.HEVCVideoExtension_8wekyb3d8bbwe\Microsoft.HEVCVideoExtension_2.4.13.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_split.scale-140_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_split.scale-140_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_split.scale-180_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_split.scale-180_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_split.scale-200_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_split.scale-200_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe\Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftStickyNotes_4.0.6105.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe\Microsoft.MicrosoftStickyNotes_4.0.6105.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftStickyNotes_4.0.6105.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe\Microsoft.MicrosoftStickyNotes_4.0.6105.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftStickyNotes_4.0.6105.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe\Microsoft.MicrosoftStickyNotes_4.0.6105.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MicrosoftStickyNotes_6.1.5.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe\Microsoft.MicrosoftStickyNotes_6.1.5.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MPEG2VideoExtension_1.2.10.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.MPEG2VideoExtension_8wekyb3d8bbwe\Microsoft.MPEG2VideoExtension_1.2.10.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.MPEG2VideoExtension_1.2.10.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.MPEG2VideoExtension_8wekyb3d8bbwe\Microsoft.MPEG2VideoExtension_1.2.10.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.NET.Native.Framework.2.2_8wekyb3d8bbwe\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_arm__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.NET.Native.Framework.2.2_8wekyb3d8bbwe\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_arm__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.NET.Native.Runtime.2.2_8wekyb3d8bbwe\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_arm__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.NET.Native.Runtime.2.2_8wekyb3d8bbwe\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_arm__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.OutlookForWindows_1.0.0.0_neutral__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.OutlookForWindows_8wekyb3d8bbwe\Microsoft.OutlookForWindows_1.0.0.0_neutral__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Paint_11.2412.295.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Paint_8wekyb3d8bbwe\Microsoft.Paint_11.2412.295.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Paint_11.2412.295.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Paint_8wekyb3d8bbwe\Microsoft.Paint_11.2412.295.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Paint_11.2412.295.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Paint_8wekyb3d8bbwe\Microsoft.Paint_11.2412.295.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Paint_11.2412.295.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.Paint_8wekyb3d8bbwe\Microsoft.Paint_11.2412.295.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.RawImageExtension_2.5.5.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.RawImageExtension_8wekyb3d8bbwe\Microsoft.RawImageExtension_2.5.5.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.RawImageExtension_2.5.5.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.RawImageExtension_8wekyb3d8bbwe\Microsoft.RawImageExtension_2.5.5.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ScreenSketch_11.2307.59.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ScreenSketch_8wekyb3d8bbwe\Microsoft.ScreenSketch_11.2307.59.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ScreenSketch_11.2307.59.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ScreenSketch_8wekyb3d8bbwe\Microsoft.ScreenSketch_11.2307.59.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ScreenSketch_11.2307.59.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ScreenSketch_8wekyb3d8bbwe\Microsoft.ScreenSketch_11.2307.59.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ScreenSketch_2022.2307.59.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.ScreenSketch_8wekyb3d8bbwe\Microsoft.ScreenSketch_2022.2307.59.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.SecHealthUI_1000.26100.6584.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.SecHealthUI_8wekyb3d8bbwe\Microsoft.SecHealthUI_1000.26100.6584.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.StorePurchaseApp_22408.1400.1.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.StorePurchaseApp_8wekyb3d8bbwe\Microsoft.StorePurchaseApp_22408.1400.1.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.StorePurchaseApp_22408.1400.1.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.StorePurchaseApp_8wekyb3d8bbwe\Microsoft.StorePurchaseApp_22408.1400.1.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Todos_0.120.7961.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Todos_8wekyb3d8bbwe\Microsoft.Todos_0.120.7961.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Todos_0.120.7961.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Todos_8wekyb3d8bbwe\Microsoft.Todos_0.120.7961.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Todos_0.120.7961.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Todos_8wekyb3d8bbwe\Microsoft.Todos_0.120.7961.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Todos_2.120.7961.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.Todos_8wekyb3d8bbwe\Microsoft.Todos_2.120.7961.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.UI.Xaml.2.8_8.2310.30001.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.UI.Xaml.2.8_8wekyb3d8bbwe\Microsoft.UI.Xaml.2.8_8.2310.30001.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.VCLibs.140.00.UWPDesktop_8wekyb3d8bbwe\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00_14.0.33519.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.VCLibs.140.00_8wekyb3d8bbwe\Microsoft.VCLibs.140.00_14.0.33519.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.VCLibs.140.00_14.0.33519.0_arm__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.VCLibs.140.00_8wekyb3d8bbwe\Microsoft.VCLibs.140.00_14.0.33519.0_arm__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.VP9VideoExtensions_1.2.6.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.VP9VideoExtensions_8wekyb3d8bbwe\Microsoft.VP9VideoExtensions_1.2.6.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.VP9VideoExtensions_1.2.6.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.VP9VideoExtensions_8wekyb3d8bbwe\Microsoft.VP9VideoExtensions_1.2.6.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WebMediaExtensions_2.1.20.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WebMediaExtensions_8wekyb3d8bbwe\Microsoft.WebMediaExtensions_2.1.20.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WebMediaExtensions_2.1.20.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WebMediaExtensions_8wekyb3d8bbwe\Microsoft.WebMediaExtensions_2.1.20.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WebpImageExtension_1.2.10.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WebpImageExtension_8wekyb3d8bbwe\Microsoft.WebpImageExtension_1.2.10.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WebpImageExtension_1.2.10.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WebpImageExtension_8wekyb3d8bbwe\Microsoft.WebpImageExtension_1.2.10.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.DevHome_0.1700.597.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Windows.DevHome_8wekyb3d8bbwe\Microsoft.Windows.DevHome_0.1700.597.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.DevHome_0.1700.597.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Windows.DevHome_8wekyb3d8bbwe\Microsoft.Windows.DevHome_0.1700.597.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.DevHome_0.1700.597.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Windows.DevHome_8wekyb3d8bbwe\Microsoft.Windows.DevHome_0.1700.597.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.DevHome_0.1701.597.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.Windows.DevHome_8wekyb3d8bbwe\Microsoft.Windows.DevHome_0.1701.597.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.Photos_24.24070.23002.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Windows.Photos_8wekyb3d8bbwe\Microsoft.Windows.Photos_24.24070.23002.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.Photos_24.24070.23002.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Windows.Photos_8wekyb3d8bbwe\Microsoft.Windows.Photos_24.24070.23002.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.Photos_24.24070.23002.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Windows.Photos_8wekyb3d8bbwe\Microsoft.Windows.Photos_24.24070.23002.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Windows.Photos_24.24070.23002.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.Windows.Photos_8wekyb3d8bbwe\Microsoft.Windows.Photos_24.24070.23002.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsAlarms_1.1.29.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsAlarms_8wekyb3d8bbwe\Microsoft.WindowsAlarms_1.1.29.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsAlarms_1.1.29.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsAlarms_8wekyb3d8bbwe\Microsoft.WindowsAlarms_1.1.29.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsAlarms_1.1.29.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsAlarms_8wekyb3d8bbwe\Microsoft.WindowsAlarms_1.1.29.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsAlarms_2021.2503.4.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsAlarms_8wekyb3d8bbwe\Microsoft.WindowsAlarms_2021.2503.4.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.1.5_5001.311.2039.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsAppRuntime.1.5_8wekyb3d8bbwe\Microsoft.WindowsAppRuntime.1.5_5001.311.2039.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsAppRuntime.1.6_6000.401.2352.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsAppRuntime.1.6_8wekyb3d8bbwe\Microsoft.WindowsAppRuntime.1.6_6000.401.2352.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCalculator_11.2502.2.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsCalculator_8wekyb3d8bbwe\Microsoft.WindowsCalculator_11.2502.2.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCalculator_11.2502.2.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsCalculator_8wekyb3d8bbwe\Microsoft.WindowsCalculator_11.2502.2.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCalculator_11.2502.2.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsCalculator_8wekyb3d8bbwe\Microsoft.WindowsCalculator_11.2502.2.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCalculator_2021.2502.2.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsCalculator_8wekyb3d8bbwe\Microsoft.WindowsCalculator_2021.2502.2.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCamera_2022.2505.2.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsCamera_8wekyb3d8bbwe\Microsoft.WindowsCamera_2022.2505.2.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCamera_2025.2505.2.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsCamera_8wekyb3d8bbwe\Microsoft.WindowsCamera_2025.2505.2.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCamera_2025.2505.2.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsCamera_8wekyb3d8bbwe\Microsoft.WindowsCamera_2025.2505.2.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsCamera_2025.2505.2.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsCamera_8wekyb3d8bbwe\Microsoft.WindowsCamera_2025.2505.2.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsFeedbackHub_1.2401.20253.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe\Microsoft.WindowsFeedbackHub_1.2401.20253.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsFeedbackHub_1.2401.20253.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe\Microsoft.WindowsFeedbackHub_1.2401.20253.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsFeedbackHub_1.2401.20253.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe\Microsoft.WindowsFeedbackHub_1.2401.20253.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsFeedbackHub_2024.125.1522.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsFeedbackHub_8wekyb3d8bbwe\Microsoft.WindowsFeedbackHub_2024.125.1522.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2501.31.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsNotepad_8wekyb3d8bbwe\Microsoft.WindowsNotepad_11.2501.31.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2501.31.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsNotepad_8wekyb3d8bbwe\Microsoft.WindowsNotepad_11.2501.31.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2501.31.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsNotepad_8wekyb3d8bbwe\Microsoft.WindowsNotepad_11.2501.31.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsNotepad_11.2501.31.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsNotepad_8wekyb3d8bbwe\Microsoft.WindowsNotepad_11.2501.31.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsSoundRecorder_1.1.5.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe\Microsoft.WindowsSoundRecorder_1.1.5.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsSoundRecorder_1.1.5.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe\Microsoft.WindowsSoundRecorder_1.1.5.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsSoundRecorder_1.1.5.0_neutral_split.scale-200_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe\Microsoft.WindowsSoundRecorder_1.1.5.0_neutral_split.scale-200_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsSoundRecorder_2021.2504.0.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe\Microsoft.WindowsSoundRecorder_2021.2504.0.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsStore_22503.1400.1.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsStore_8wekyb3d8bbwe\Microsoft.WindowsStore_22503.1400.1.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsStore_22503.1400.1.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsStore_8wekyb3d8bbwe\Microsoft.WindowsStore_22503.1400.1.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.18.10301.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.WindowsTerminal_8wekyb3d8bbwe\Microsoft.WindowsTerminal_1.18.10301.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_3001.18.10301.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.WindowsTerminal_8wekyb3d8bbwe\Microsoft.WindowsTerminal_3001.18.10301.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Xbox.TCUI_1.23.28005.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.Xbox.TCUI_8wekyb3d8bbwe\Microsoft.Xbox.TCUI_1.23.28005.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.Xbox.TCUI_1.23.28005.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.Xbox.TCUI_8wekyb3d8bbwe\Microsoft.Xbox.TCUI_1.23.28005.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_7.325.7221.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\Microsoft.XboxGamingOverlay_7.325.7221.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxIdentityProvider_12.110.15002.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxIdentityProvider_8wekyb3d8bbwe\Microsoft.XboxIdentityProvider_12.110.15002.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxIdentityProvider_8wekyb3d8bbwe\Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_split.scale-200_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxIdentityProvider_8wekyb3d8bbwe\Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_split.scale-200_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.XboxIdentityProvider_8wekyb3d8bbwe\Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxSpeechToTextOverlay_8wekyb3d8bbwe\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxSpeechToTextOverlay_8wekyb3d8bbwe\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.XboxSpeechToTextOverlay_8wekyb3d8bbwe\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.XboxSpeechToTextOverlay_8wekyb3d8bbwe\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.YourPhone_0.25062.84.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.YourPhone_8wekyb3d8bbwe\Microsoft.YourPhone_0.25062.84.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.YourPhone_0.25062.84.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.YourPhone_8wekyb3d8bbwe\Microsoft.YourPhone_0.25062.84.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.YourPhone_0.25062.84.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.YourPhone_8wekyb3d8bbwe\Microsoft.YourPhone_0.25062.84.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.YourPhone_1.25062.84.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.YourPhone_8wekyb3d8bbwe\Microsoft.YourPhone_1.25062.84.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ZuneMusic_11.2501.9.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ZuneMusic_8wekyb3d8bbwe\Microsoft.ZuneMusic_11.2501.9.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ZuneMusic_11.2501.9.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ZuneMusic_8wekyb3d8bbwe\Microsoft.ZuneMusic_11.2501.9.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ZuneMusic_11.2501.9.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key Microsoft.ZuneMusic_8wekyb3d8bbwe\Microsoft.ZuneMusic_11.2501.9.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\Microsoft.ZuneMusic_11.2501.9.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key Microsoft.ZuneMusic_8wekyb3d8bbwe\Microsoft.ZuneMusic_11.2501.9.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftCorporationII.QuickAssist_2.0.35.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe\MicrosoftCorporationII.QuickAssist_2.0.35.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftCorporationII.QuickAssist_2.0.35.0_neutral_split.scale-100_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe\MicrosoftCorporationII.QuickAssist_2.0.35.0_neutral_split.scale-100_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftCorporationII.QuickAssist_2.0.35.0_neutral_split.scale-125_8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe\MicrosoftCorporationII.QuickAssist_2.0.35.0_neutral_split.scale-125_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftCorporationII.QuickAssist_2025.331.2057.0_neutral_~_8wekyb3d8bbwe\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe\MicrosoftCorporationII.QuickAssist_2025.331.2057.0_neutral_~_8wekyb3d8bbwe 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_525.18101.90.9_arm64__cw5n1h2txyewy\AppxManifest.xml to appxalluserstore Staged key MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\MicrosoftWindows.Client.WebExperience_525.18101.90.9_arm64__cw5n1h2txyewy 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_525.18101.90.9_neutral_~_cw5n1h2txyewy\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\MicrosoftWindows.Client.WebExperience_525.18101.90.9_neutral_~_cw5n1h2txyewy 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_0.25062.28.0_arm64__cw5n1h2txyewy\AppxManifest.xml to appxalluserstore Staged key MicrosoftWindows.CrossDevice_cw5n1h2txyewy\MicrosoftWindows.CrossDevice_0.25062.28.0_arm64__cw5n1h2txyewy 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_0.25062.28.0_neutral_split.scale-100_cw5n1h2txyewy\AppxManifest.xml to appxalluserstore Staged key MicrosoftWindows.CrossDevice_cw5n1h2txyewy\MicrosoftWindows.CrossDevice_0.25062.28.0_neutral_split.scale-100_cw5n1h2txyewy 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_0.25062.28.0_neutral_split.scale-125_cw5n1h2txyewy\AppxManifest.xml to appxalluserstore Staged key MicrosoftWindows.CrossDevice_cw5n1h2txyewy\MicrosoftWindows.CrossDevice_0.25062.28.0_neutral_split.scale-125_cw5n1h2txyewy 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_1.25062.28.0_neutral_~_cw5n1h2txyewy\AppxMetadata\AppxBundleManifest.xml to appxalluserstore Staged key MicrosoftWindows.CrossDevice_cw5n1h2txyewy\MicrosoftWindows.CrossDevice_1.25062.28.0_neutral_~_cw5n1h2txyewy 
+2024-04-01 00:46:50, Info                  SYSPRP Wrote C:\Program Files\WindowsApps\MSTeams_1.0.0.0_arm64__8wekyb3d8bbwe\AppxManifest.xml to appxalluserstore Staged key MSTeams_8wekyb3d8bbwe\MSTeams_1.0.0.0_arm64__8wekyb3d8bbwe 
+2024-04-01 00:46:50, Warning               SYSPRP Ignoring folder Mutable because could not convert to family name
+2024-04-01 00:46:50, Warning               SYSPRP Ignoring folder MutableBackup because could not convert to family name
+2024-04-01 00:46:50, Warning               SYSPRP Ignoring folder Projected because could not convert to family name
+2024-04-01 00:47:52, Info                  SYSPRP Preregistered inbox packages with hr=0x00000000
+2024-04-01 00:47:53, Info                  SYSPRP Got 100 packages to pre-register.
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.CloudExperienceHost_10.0.26100.1_neutral_neutral_cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.BioEnrollment_10.0.19587.1000_neutral__cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.AAD.BrokerPlugin_1000.19580.1000.2_neutral_neutral_cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.OOBENetworkConnectionFlow_10.0.21302.1000_neutral__cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.OOBENetworkCaptivePortal_10.0.26100.1000_neutral__cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered MicrosoftWindows.UndockedDevKit_10.0.26100.1_neutral_neutral_cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.UI.Xaml.CBS_9.2504.3002.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered MicrosoftWindows.Client.Core_1000.26100.78.0_arm64__cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered MicrosoftWindows.Client.CBS_1000.26100.234.0_arm64__cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.StartMenuExperienceHost_10.0.26100.4768_neutral_neutral_cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.ShellExperienceHost_10.0.26100.5074_neutral_neutral_cw5n1h2txyewy
+2024-04-01 00:47:53, Info                  SYSPRP Successfully pre-registered windows.immersivecontrolpanel_10.0.8.1000_neutral_neutral_cw5n1h2txyewy
+2024-04-01 00:47:57, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsAppRuntime.1.5_5001.311.2039.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:47:58, Info                  SYSPRP Successfully pre-registered Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:47:58, Info                  SYSPRP Successfully pre-registered Microsoft.NET.Native.Framework.2.2_2.2.29512.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:47:59, Warning               SYSPRP Failed to pre-register package Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_arm__8wekyb3d8bbwe: 0x80073d10.
+2024-04-01 00:47:59, Warning               SYSPRP Failed to pre-register package Microsoft.NET.Native.Framework.2.2_2.2.29512.0_arm__8wekyb3d8bbwe: 0x80073d10.
+2024-04-01 00:48:00, Info                  SYSPRP Successfully pre-registered Microsoft.UI.Xaml.2.8_8.2310.30001.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:48:00, Warning               SYSPRP Failed to pre-register package Microsoft.VCLibs.140.00_14.0.33519.0_arm__8wekyb3d8bbwe: 0x80073d10.
+2024-04-01 00:48:07, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsAppRuntime.1.6_6000.401.2352.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:48:08, Info                  SYSPRP Successfully pre-registered Microsoft.VCLibs.140.00_14.0.33519.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:48:09, Info                  SYSPRP Successfully pre-registered Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:48:11, Info                  SYSPRP Successfully pre-registered Clipchamp.Clipchamp_4.3.10120.0_neutral_~_yxz26nhyzhsrt
+2024-04-01 00:48:12, Info                  SYSPRP Successfully pre-registered Microsoft.ApplicationCompatibilityEnhancements_1.2401.10.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:14, Info                  SYSPRP Successfully pre-registered Microsoft.AV1VideoExtension_1.3.20.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:16, Info                  SYSPRP Successfully pre-registered Microsoft.AVCEncoderVideoExtension_1.1.17.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:22, Info                  SYSPRP Successfully pre-registered Microsoft.BingNews_4.1.24002.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:23, Info                  SYSPRP Successfully pre-registered Microsoft.BingSearch_2022.1.33.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:25, Info                  SYSPRP Successfully pre-registered Microsoft.BingWeather_4.54.63017.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:27, Info                  SYSPRP Successfully pre-registered Microsoft.DesktopAppInstaller_2024.1108.1842.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:30, Info                  SYSPRP Successfully pre-registered Microsoft.GetHelp_10.2407.22193.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:37, Info                  SYSPRP Successfully pre-registered Microsoft.HEIFImageExtension_1.2.20.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:38, Info                  SYSPRP Successfully pre-registered Microsoft.HEVCVideoExtension_2.4.13.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:41, Info                  SYSPRP Successfully pre-registered Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:43, Info                  SYSPRP Successfully pre-registered Microsoft.MicrosoftSolitaireCollection_4.22.3190.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:45, Info                  SYSPRP Successfully pre-registered Microsoft.MicrosoftStickyNotes_6.1.5.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:46, Info                  SYSPRP Successfully pre-registered Microsoft.MPEG2VideoExtension_1.2.10.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:46, Info                  SYSPRP Successfully pre-registered Microsoft.OutlookForWindows_1.0.0.0_neutral__8wekyb3d8bbwe
+2024-04-01 00:48:50, Info                  SYSPRP Successfully pre-registered Microsoft.Paint_11.2412.295.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:51, Info                  SYSPRP Successfully pre-registered Microsoft.RawImageExtension_2.5.5.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:52, Info                  SYSPRP Successfully pre-registered Microsoft.ScreenSketch_2022.2307.59.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:54, Info                  SYSPRP Successfully pre-registered Microsoft.SecHealthUI_1000.26100.6584.0_arm64__8wekyb3d8bbwe
+2024-04-01 00:48:56, Info                  SYSPRP Successfully pre-registered Microsoft.StorePurchaseApp_22408.1400.1.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:48:57, Info                  SYSPRP Successfully pre-registered Microsoft.Todos_2.120.7961.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:03, Info                  SYSPRP Successfully pre-registered Microsoft.VP9VideoExtensions_1.2.6.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:04, Info                  SYSPRP Successfully pre-registered Microsoft.WebMediaExtensions_2.1.20.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:05, Info                  SYSPRP Successfully pre-registered Microsoft.WebpImageExtension_1.2.10.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:06, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.DevHome_0.1701.597.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:08, Info                  SYSPRP Successfully pre-registered Microsoft.Windows.Photos_24.24070.23002.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:10, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsAlarms_2021.2503.4.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:12, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsCalculator_2021.2502.2.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:14, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsCamera_2022.2505.2.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:15, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsFeedbackHub_2024.125.1522.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:17, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsNotepad_11.2501.31.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:19, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsSoundRecorder_2021.2504.0.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:21, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsStore_22503.1400.1.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:23, Info                  SYSPRP Successfully pre-registered Microsoft.WindowsTerminal_3001.18.10301.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:23, Info                  SYSPRP Successfully pre-registered Microsoft.Xbox.TCUI_1.23.28005.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:25, Info                  SYSPRP Successfully pre-registered Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:26, Info                  SYSPRP Successfully pre-registered Microsoft.XboxIdentityProvider_12.110.15002.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:27, Info                  SYSPRP Successfully pre-registered Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:29, Info                  SYSPRP Successfully pre-registered Microsoft.YourPhone_1.25062.84.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:30, Info                  SYSPRP Successfully pre-registered Microsoft.ZuneMusic_11.2501.9.0_neutral_~_8wekyb3d8bbwe
+2024-04-01 00:49:31, Info                  SYSPRP Successfully pre-registered MicrosoftCorporationII.QuickAssist_2025.331.2057.0_neutral_~_8wekyb3d8bbwe

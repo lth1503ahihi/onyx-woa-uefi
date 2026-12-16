@@ -1,0 +1,12 @@
+﻿2024-04-01 00:46:19, Info                         [windeploy.exe] ------------------------------------------------
+2024-04-01 00:46:19, Info                         [windeploy.exe] WinDeploy.exe launched with command-line []...
+2024-04-01 00:46:19, Info                         [windeploy.exe] LogBootDeviceInfo:The firmware boot device ARC path is [multi(0)disk(0)rdisk(0)partition(35)] and NT path is [\Device\Harddisk0\Partition35].
+2024-04-01 00:46:19, Info                         [windeploy.exe] LogBootDeviceInfo:The system boot device ARC path is [multi(0)disk(0)rdisk(0)partition(36)] and NT path is [\Device\Harddisk0\Partition36].
+2024-04-01 00:46:19, Info                         [windeploy.exe] Waiting for essential OOBE services to start...
+2024-04-01 00:46:19, Info                         [windeploy.exe] Essential OOBE services started successfully.
+2024-04-01 00:46:19, Info                         [windeploy.exe] Found generalization state [0x4], setup.exe completion flag [False] --> launching setup.exe.
+2024-04-01 00:46:19, Info                         [windeploy.exe] Windeploy: Running default setup.
+2024-04-01 00:46:19, Info                         [windeploy.exe] Launching [C:\Windows\system32\oobe\setup.exe]...
+2024-04-01 00:46:31, Info                         [svchost.exe] Enter WinReIsWimBootEnabled
+2024-04-01 00:46:31, Info                         [svchost.exe] Parameters: pszWinDir: NULL
+2024-04-01 00:46:31, Info                         [svchost.exe] Exit WinReIsWimBootEnabled returns 0 with last error: 0x2

@@ -1,0 +1,84 @@
+Online ChargeType ChargeEnable ChargeMode Vbus   Ibus   BTB_Status Batt_Auth W_TL W_SIC   WL_TL WL_STL WL_SIC   ChargeStatus uiSoc uiSoh F_Volt F_Curr  F_temp fg_type Cell      RSoc Soh Volt Curr    RM    FCC   Qmax  Temp SOA cp_vusb cp_vbus cp_ibus cp_ibat cp_vbat cp_vout port_temp port_temp1 shell_temp 
+sample 0 85.64
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4743000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=0 vusb=0 ibus=0 vpack=4312 
+1      10         0x3ff1       0          4745   1403   0          0         0    0       0     0      0        1            90    0     4317   -1125   309    3       atl       87   89  4317 -1125   5497  6364  7416  309  0   4750    4768    0       0       4326    4325    31        30         0          
+sample 1 86.77
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4744000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4315 
+1      10         0x3ff1       0          4744   1403   0          0         0    0       0     0      0        1            90    0     4318   -1150   309    3       atl       87   89  4318 -1150   5497  6364  7416  309  0   4750    4768    0       0       4323    4326    31        30         0          
+sample 2 87.91
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4745000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4308 
+1      10         0x3ff1       0          4744   1403   0          0         0    0       0     0      0        1            90    0     4317   -1146   309    3       atl       87   89  4317 -1146   5498  6364  7416  309  0   4750    4768    0       0       4325    4327    31        31         0          
+sample 3 89.04
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4745000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4750 ibus=0 vpack=4307 
+1      10         0x3ff1       0          4745   1403   0          0         0    0       0     0      0        1            90    0     4311   -1090   309    3       atl       87   89  4311 -1090   5498  6364  7416  309  0   4750    4768    0       0       4326    4327    31        30         0          
+sample 4 90.17
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4745000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4311 
+1      10         0x3ff1       0          4744   1403   0          0         0    0       0     0      0        1            90    0     4300   -935    309    3       atl       87   89  4300 -935    5498  6364  7416  309  0   4750    4775    0       0       4325    4325    31        31         0          
+sample 5 91.31
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4743000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4750 ibus=0 vpack=4307 
+1      10         0x3ff1       0          4746   1403   0          0         0    0       0     0      0        1            90    0     4301   -791    309    3       atl       87   89  4301 -791    5498  6364  7416  308  0   4750    4762    0       0       4325    4327    31        31         0          
+sample 6 92.44
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4746000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4750 ibus=0 vpack=4320 
+1      10         0x3ff1       0          4745   1403   0          0         0    0       0     0      0        1            90    0     4317   -890    309    3       atl       87   89  4317 -890    5499  6364  7416  308  0   4756    4775    0       0       4323    4323    31        31         0          
+sample 7 93.58
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4746000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4313 
+1      10         0x3ff1       0          4745   1403   0          0         0    0       0     0      0        1            90    0     4318   -1088   309    3       atl       87   89  4318 -1088   5499  6364  7416  309  0   4750    4768    0       0       4327    4328    31        31         0          
+sample 8 94.71
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4743000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4315 
+1      10         0x3ff1       0          4746   1403   0          0         0    0       0     0      0        1            90    0     4318   -1137   309    3       atl       87   89  4318 -1137   5499  6364  7416  309  0   4750    4768    0       0       4325    4325    31        31         0          
+sample 9 95.85
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4747000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4301 
+1      10         0x3ff1       0          4746   1403   0          0         0    0       0     0      0        1            90    0     4318   -1146   309    3       atl       87   89  4318 -1146   5500  6364  7416  309  0   4750    4775    0       0       4325    4326    31        31         0          
+sample 10 96.97
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4745000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4762 vusb=4750 ibus=0 vpack=4302 
+1      10         0x3ff1       0          4744   1403   0          0         0    0       0     0      0        1            90    0     4317   -1137   309    3       atl       87   89  4317 -1137   5500  6364  7416  309  0   4750    4762    0       0       4325    4326    31        31         0          
+sample 11 98.10
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4746000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4756 ibus=0 vpack=4301 
+1      10         0x3ff1       0          4746   1403   0          0         0    0       0     0      0        1            90    0     4305   -1035   309    3       atl       87   89  4305 -1035   5500  6364  7416  309  0   4750    4775    0       0       4327    4326    31        31         0          
+sample 12 99.24
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4746000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4750 ibus=0 vpack=4320 
+1      10         0x3ff1       0          4746   1403   0          0         0    0       0     0      0        1            90    0     4296   -819    309    3       atl       87   89  4296 -819    5500  6364  7416  309  0   4750    4775    0       0       4326    4328    31        31         0          
+sample 13 100.38
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4749000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4756 ibus=0 vpack=4300 
+1      10         0x3ff1       0          4750   1403   0          0         0    0       0     0      0        1            90    0     4313   -786    309    3       atl       87   89  4313 -786    5501  6364  7416  309  0   4756    4775    0       0       4323    4325    31        31         0          
+sample 14 101.51
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4750000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4756 ibus=0 vpack=4317 
+1      10         0x3ff1       0          4747   1403   0          0         0    0       0     0      0        1            90    0     4319   -1023   309    3       atl       87   89  4319 -1023   5501  6364  7416  309  0   4756    4768    0       0       4326    4326    31        31         0          
+sample 15 102.65
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4747000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4775 vusb=4750 ibus=0 vpack=4316 
+1      10         0x3ff1       0          4746   1403   0          0         0    0       0     0      0        1            90    0     4319   -1142   309    3       atl       87   89  4319 -1142   5501  6364  7416  308  0   4756    4775    0       0       4326    4328    31        31         0          
+sample 16 103.79
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4748000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4750 ibus=0 vpack=4317 
+1      10         0x3ff1       0          4747   1403   0          0         0    0       0     0      0        1            90    0     4319   -1145   309    3       atl       87   89  4319 -1145   5501  6364  7416  308  0   4750    4768    0       0       4325    4327    31        31         0          
+sample 17 104.93
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4747000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4768 vusb=4756 ibus=0 vpack=4302 
+1      10         0x3ff1       0          4745   1403   0          0         0    0       0     0      0        1            90    0     4317   -1133   309    3       atl       87   89  4317 -1133   5502  6364  7416  309  0   4750    4775    0       0       4327    4327    31        31         0          
+sample 18 106.08
+power_role=source [sink] data_role=host [device] role=device otg_in=0 voltage_now=4740000 typec_mode=3 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=4762 vusb=4750 ibus=0 vpack=4306 
+1      10         0x3ff1       0          4709   1403   0          0         0    0       0     0      0        1            90    0     4313   -1095   309    3       atl       87   89  4313 -1095   5502  6364  7416  309  0   4700    4725    0       0       4325    4326    31        31         0          
+sample 19 107.20
+power_role=source [sink] data_role=host [device] role=none otg_in=0 voltage_now=266000 typec_mode=0 cc_orientation=0 chip_ok=1 ovpgate=0 vbus=431 vusb=2612 ibus=0 vpack=4226 
+0      0          0x3ff0       0          248    0      0          0         0    0       0     0      0        2            90    0     4296   -888    309    3       atl       87   89  4296 -888    5503  6364  7416  308  0   1312    237     0       0       4242    4242    31        30         0          
+sample 20 108.33
+power_role=source [sink] data_role=host [device] role=none otg_in=0 voltage_now=103000 typec_mode=0 cc_orientation=0 chip_ok=1 ovpgate=0 vbus=87 vusb=318 ibus=0 vpack=4226 
+0      0          0x3ff0       0          104    0      0          0         0    0       0     0      0        2            90    0     4236   785     309    3       atl       87   89  4236 785     5502  6364  7416  309  0   300     87      0       0       4240    4241    31        30         0          
+sample 21 109.47
+power_role=source [sink] data_role=host [device] role=none otg_in=0 voltage_now=56000 typec_mode=0 cc_orientation=0 chip_ok=1 ovpgate=0 vbus=37 vusb=100 ibus=0 vpack=4218 
+0      0          0x3ff0       0          52     0      0          0         0    0       0     0      0        2            90    0     4245   604     309    3       atl       87   89  4245 604     5502  6364  7416  309  0   100     37      0       0       4236    4241    30        30         0          
+sample 22 110.61
+power_role=source [sink] data_role=host [device] role=none otg_in=0 voltage_now=38000 typec_mode=0 cc_orientation=0 chip_ok=1 ovpgate=0 vbus=25 vusb=50 ibus=0 vpack=4230 
+0      0          0x3ff0       0          36     0      0          0         0    0       0     0      0        2            90    0     4244   401     309    3       atl       87   89  4244 401     5502  6364  7416  309  0   43      25      0       0       4228    4238    30        30         0          
+sample 23 111.76
+power_role=source [sink] data_role=host [device] role=none otg_in=0 voltage_now=29000 typec_mode=0 cc_orientation=0 chip_ok=1 ovpgate=0 vbus=12 vusb=25 ibus=0 vpack=4211 
+0      0          0x3ff0       0          28     0      0          0         0    0       0     0      0        2            90    0     4242   374     309    3       atl       87   89  4242 374     5502  6364  7416  309  0   25      12      0       0       4236    4236    30        30         0          
+sample 24 112.89
+power_role=[source] sink data_role=[host] device role=host otg_in=0 voltage_now=5079000 typec_mode=0 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=5100 vusb=5075 ibus=0 vpack=4215 
+0      0          0x3ff0       0          5082   97     0          0         0    0       0     0      0        2            90    0     4220   846     309    3       atl       87   89  4220 846     5502  6364  7416  309  0   5075    5093    0       0       4217    4225    30        30         0          
+sample 25 114.03
+power_role=[source] sink data_role=[host] device role=host otg_in=0 voltage_now=5082000 typec_mode=0 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=5093 vusb=5075 ibus=0 vpack=4192 
+0      0          0x3ff0       0          5084   137    0          0         0    0       0     0      0        2            90    0     4228   573     309    3       atl       87   89  4228 573     5501  6364  7416  310  0   5075    5093    0       0       4201    4203    30        30         0          
+sample 26 115.16
+power_role=[source] sink data_role=[host] device role=host otg_in=0 voltage_now=5083000 typec_mode=0 cc_orientation=2 chip_ok=1 ovpgate=1 vbus=5093 vusb=5075 ibus=0 vpack=4201 
+0      0          0x3ff0       0          5083   122    0          0         0    0       0     0      0        2            90    0     4212   707     309    3       atl       87   89  4212 707     5501  6364  7416  310  0   5075    5100    0       0       4220    4218    30        30         0          
+sample 27 116.30
+power_role=[source] sink data_role=[host] device 

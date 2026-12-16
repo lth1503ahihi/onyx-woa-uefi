@@ -1,0 +1,2 @@
+.echo === RESUME_TARGET ===
+g

@@ -1,0 +1,172 @@
+vendor_boot.img: ver=4, page_size=4096, hdr_size=2128, ramdisk_size=37688257, dtb_offset=0x23f3000, dtb_size=966906, dtb_addr=0x1f00000
+Parsed 2 DTB(s) inside vendor_boot.dtb
+
+--- DTB #0 offset=0x0 size=483533 model='Qualcomm Technologies, Inc. Tuna SoC' compat='qcom,tuna' ---
+  [Node] /memory
+    reg = <0x0 0x0 0x0 0x0>
+  [Node] /reserved-memory
+    ranges = <empty>
+  [Node] /reserved-memory/non_secure_display_region
+    compatible = "shared-dma-pool"
+  [Node] /soc
+    compatible = "simple-bus"
+    ranges = <0x0 0x0 0x0 0xffffffff>
+  [Node] /soc/kgsl-smmu@3da0000
+    compatible = "qcom,qsmmu-v500", "qcom,adreno-smmu"
+    reg = <0x3da0000 0x40000>
+    ranges = <empty>
+    interrupts = [312 bytes: 00000000000002a10000000400000000000002a50000000400000000000002a6...]
+  [Node] /soc/iommu_test_device/usecase5_kgsl
+    compatible = "qcom,iommu-debug-usecase"
+  [Node] /soc/iommu_test_device/usecase6_kgsl_dma
+    compatible = "qcom,iommu-debug-usecase"
+  [Node] /soc/qcom,dma-heaps/qcom,display
+  [Node] /soc/qcom,kgsl-3d0@3d00000
+    compatible = "qcom,adreno-gpu-gen8-6-0", "qcom,kgsl-3d0"
+    reg = <0x3d00000 0x40000 0x3d50000 0x10000 0x3d61000 0x3000 0x3d9e000 0x2000 0x10900000 0x80000 0x10048000 0x8000 0x10b05000 0x1000>
+    status = "ok"
+    interrupts = <0x0 0x12c 0x4 0x0 0x50 0x4>
+    qcom,chipid = <0x44030000>
+  [Node] /soc/interrupt-controller@17100000
+    compatible = "arm,gic-v3"
+    reg = <0x17100000 0x10000 0x17180000 0x200000>
+    ranges = <empty>
+    interrupts = <0x1 0x9 0x4>
+  [Node] /soc/timer
+    compatible = "arm,armv8-timer"
+    interrupts = <0x1 0xd 0xff08 0x1 0xe 0xff08 0x1 0xb 0xff08 0x1 0xc 0xff08>
+  [Node] /soc/timer@17420000
+    compatible = "arm,armv7-timer-mem"
+    reg = <0x17420000 0x1000>
+    ranges = <empty>
+  [Node] /soc/interrupt-controller@b220000
+    compatible = "qcom,tuna-pdc", "qcom,pdc"
+    reg = <0xb220000 0x10000 0x174000f0 0x64>
+  [Node] /soc/pinctrl@f000000/usb_phy_ps
+  [Node] /soc/pinctrl@f000000/usb_phy_ps/usb3phy_portselect_default
+  [Node] /soc/pinctrl@f000000/usb_phy_ps/usb3phy_portselect_gpio
+  [Node] /soc/clocks/usb3_phy_wrapper_gcc_usb30_pipe_clk
+    compatible = "fixed-clock"
+  [Node] /soc/ufshc_dma_resv_region
+  [Node] /soc/ufshc@1d84000
+    compatible = "qcom,ufshc"
+    reg = <0x1d84000 0x3000 0x1d88000 0x18000 0x1da5000 0x2000 0x1da4000 0x10>
+    status = "disabled"
+    interrupts = <0x0 0x109 0x4>
+  [Node] /soc/qcom,spmi@c42d000/qcom,pmk8550@0/sdam@9a00/sqm-timer@b8
+    reg = <0xb8 0x2>
+  [Node] /soc/qcom,gh-qtimer@1742b000
+    compatible = "qcom,gh-qtmr"
+    reg = <0x1742b000 0x1000>
+    interrupts = <0x0 0xd 0x4>
+  [Node] /soc/ssusb@a600000
+    compatible = "qcom,dwc-usb3-msm"
+    reg = <0xa600000 0x100000 0x1fc6000 0x4>
+    ranges = <empty>
+  [Node] /soc/ssusb@a600000/dwc3@a600000
+    compatible = "snps,dwc3"
+    reg = <0x0 0xa600000 0x0 0xd93c>
+    interrupts = <0x0 0x85 0x4>
+  [Node] /soc/dwc3_mem_region
+  [Node] /soc/usb_nop_phy
+    compatible = "usb-nop-xceiv"
+  [Node] /soc/usb_audio_qmi_dev
+    compatible = "qcom,usb-audio-qmi-dev"
+  [Node] /soc/qcom,userspace-cdev/display-fps
+  [Node] /soc/qcom,dp_display@af54000
+    compatible = "qcom,dp-display"
+    reg = [96 bytes: 0af54000000001040af54200000000c00af55000000007700af560000000009c...]
+    status = "disabled"
+    interrupts = <0xc 0x0>
+  [Node] /soc/qcom,kgsl-iommu@3da0000
+    compatible = "qcom,kgsl-smmu-v2"
+    reg = <0x3da0000 0x40000>
+  [Node] /soc/qcom,gmu@3d37000
+    compatible = "qcom,gen8-gmu"
+    reg = <0x3d37000 0x68000 0x3d40000 0x10000>
+    interrupts = <0x0 0x130 0x4 0x0 0x131 0x4>
+
+--- DTB #1 offset=0x760cd size=483373 model='Qualcomm Technologies, Inc. Tuna 7 SoC' compat='qcom,tuna' ---
+  [Node] /memory
+    reg = <0x0 0x0 0x0 0x0>
+  [Node] /reserved-memory
+    ranges = <empty>
+  [Node] /reserved-memory/non_secure_display_region
+    compatible = "shared-dma-pool"
+  [Node] /soc
+    compatible = "simple-bus"
+    ranges = <0x0 0x0 0x0 0xffffffff>
+  [Node] /soc/kgsl-smmu@3da0000
+    compatible = "qcom,qsmmu-v500", "qcom,adreno-smmu"
+    reg = <0x3da0000 0x40000>
+    ranges = <empty>
+    interrupts = [312 bytes: 00000000000002a10000000400000000000002a50000000400000000000002a6...]
+  [Node] /soc/iommu_test_device/usecase5_kgsl
+    compatible = "qcom,iommu-debug-usecase"
+  [Node] /soc/iommu_test_device/usecase6_kgsl_dma
+    compatible = "qcom,iommu-debug-usecase"
+  [Node] /soc/qcom,dma-heaps/qcom,display
+  [Node] /soc/qcom,kgsl-3d0@3d00000
+    compatible = "qcom,adreno-gpu-gen8-6-0", "qcom,kgsl-3d0"
+    reg = <0x3d00000 0x40000 0x3d50000 0x10000 0x3d61000 0x3000 0x3d9e000 0x2000 0x10900000 0x80000 0x10048000 0x8000 0x10b05000 0x1000>
+    status = "ok"
+    interrupts = <0x0 0x12c 0x4 0x0 0x50 0x4>
+    qcom,chipid = <0x44030000>
+  [Node] /soc/interrupt-controller@17100000
+    compatible = "arm,gic-v3"
+    reg = <0x17100000 0x10000 0x17180000 0x200000>
+    ranges = <empty>
+    interrupts = <0x1 0x9 0x4>
+  [Node] /soc/timer
+    compatible = "arm,armv8-timer"
+    interrupts = <0x1 0xd 0xff08 0x1 0xe 0xff08 0x1 0xb 0xff08 0x1 0xc 0xff08>
+  [Node] /soc/timer@17420000
+    compatible = "arm,armv7-timer-mem"
+    reg = <0x17420000 0x1000>
+    ranges = <empty>
+  [Node] /soc/interrupt-controller@b220000
+    compatible = "qcom,tuna-pdc", "qcom,pdc"
+    reg = <0xb220000 0x10000 0x174000f0 0x64>
+  [Node] /soc/pinctrl@f000000/usb_phy_ps
+  [Node] /soc/pinctrl@f000000/usb_phy_ps/usb3phy_portselect_default
+  [Node] /soc/pinctrl@f000000/usb_phy_ps/usb3phy_portselect_gpio
+  [Node] /soc/clocks/usb3_phy_wrapper_gcc_usb30_pipe_clk
+    compatible = "fixed-clock"
+  [Node] /soc/ufshc_dma_resv_region
+  [Node] /soc/ufshc@1d84000
+    compatible = "qcom,ufshc"
+    reg = <0x1d84000 0x3000 0x1d88000 0x18000 0x1da5000 0x2000 0x1da4000 0x10>
+    status = "disabled"
+    interrupts = <0x0 0x109 0x4>
+  [Node] /soc/qcom,spmi@c42d000/qcom,pmk8550@0/sdam@9a00/sqm-timer@b8
+    reg = <0xb8 0x2>
+  [Node] /soc/qcom,gh-qtimer@1742b000
+    compatible = "qcom,gh-qtmr"
+    reg = <0x1742b000 0x1000>
+    interrupts = <0x0 0xd 0x4>
+  [Node] /soc/ssusb@a600000
+    compatible = "qcom,dwc-usb3-msm"
+    reg = <0xa600000 0x100000 0x1fc6000 0x4>
+    ranges = <empty>
+  [Node] /soc/ssusb@a600000/dwc3@a600000
+    compatible = "snps,dwc3"
+    reg = <0x0 0xa600000 0x0 0xd93c>
+    interrupts = <0x0 0x85 0x4>
+  [Node] /soc/dwc3_mem_region
+  [Node] /soc/usb_nop_phy
+    compatible = "usb-nop-xceiv"
+  [Node] /soc/usb_audio_qmi_dev
+    compatible = "qcom,usb-audio-qmi-dev"
+  [Node] /soc/qcom,userspace-cdev/display-fps
+  [Node] /soc/qcom,dp_display@af54000
+    compatible = "qcom,dp-display"
+    reg = [96 bytes: 0af54000000001040af54200000000c00af55000000007700af560000000009c...]
+    status = "disabled"
+    interrupts = <0xc 0x0>
+  [Node] /soc/qcom,kgsl-iommu@3da0000
+    compatible = "qcom,kgsl-smmu-v2"
+    reg = <0x3da0000 0x40000>
+  [Node] /soc/qcom,gmu@3d37000
+    compatible = "qcom,gen8-gmu"
+    reg = <0x3d37000 0x68000 0x3d40000 0x10000>
+    interrupts = <0x0 0x130 0x4 0x0 0x131 0x4>

@@ -1,0 +1,56 @@
+[BRIDGE] started pid 149 ['/mnt/c/Users/Administrator/AppData/Local/Temp/windbg_amd64/kd.exe', '-k', 'net:port=50005,key=1.2.3.4', '-b', '-cf', 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\kd_cmds.txt', '-y', 'srv*C:\\Users\\Administrator\\AppData\\Local\\Temp\\symbols*https://msdl.microsoft.com/download/symbols']
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\Administrator\AppData\Local\Temp\symbols*https://msdl.microsoft.com/download/symbols
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.015 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Using NET for debugging
+Opened WinSock 2.0
+Kernel Debug Target Status: [no_debuggee]; Retries: [0] times in last [7] seconds.
+Waiting to reconnect...
+Connected to target 169.254.155.7 on port 50005 on local IP 169.254.1.1.
+You can get the target MAC address by running .kdtargetmac command.
+Connected to Windows 10 26100 ARM 64-bit (AArch64) target at (Wed Dec 16 07:09:55.675 2026 (UTC - 8:00)), ptr64 TRUE
+Kernel Debugger connection established.
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\Administrator\AppData\Local\Temp\symbols*https://msdl.microsoft.com/download/symbols
+Symbol search path is: srv*C:\Users\Administrator\AppData\Local\Temp\symbols*https://msdl.microsoft.com/download/symbols
+Executable search path is: 
+Windows 10 Kernel Version 26100 MP (4 procs) Free ARM 64-bit (AArch64)
+Product: WinNt, suite: TerminalServer SingleUserTS
+Edition build lab: 26100.1.arm64fre.ge_release.240331-1435
+Kernel base = 0xfffff803`3c000000 PsLoadedModuleList = 0xfffff803`3cd6a5a0
+Debug session time: Mon Apr  1 01:14:32.433 2024 (UTC - 8:00)
+System Uptime: 0 days 0:01:19.699
+nt!DebugService2+0x8:
+fffff803`3c2013c8 d43e0000 brk         #0xF000
+1: kd> .echo === MB_REQ seq=805069794 op=1 addr=03d90000 count=1 value=00000000 ===
+=== MB_REQ seq=805069794 op=1 addr=03d90000 count=1 value=00000000 ===
+1: kd> ed fffff803`379f4680 805069794 0 1 0 1 0 64552960 0
+                                    ^ Overflow error in 'ed fffff803`379f4680 805069794 0 1 0 1 0 64552960 0'
+1: kd> g

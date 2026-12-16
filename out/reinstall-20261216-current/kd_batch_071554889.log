@@ -1,0 +1,35 @@
+[BRIDGE] started pid 414 ['/mnt/c/Users/Administrator/AppData/Local/Temp/windbg_amd64/kd.exe', '-k', 'net:port=50005,key=1.2.3.4', '-b', '-cf', 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\kd_cmds.txt', '-y', 'srv*C:\\Users\\Administrator\\AppData\\Local\\Temp\\symbols*https://msdl.microsoft.com/download/symbols']
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\Administrator\AppData\Local\Temp\symbols*https://msdl.microsoft.com/download/symbols
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.031 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Using NET for debugging
+Opened WinSock 2.0
+Kernel Debug Target Status: [no_debuggee]; Retries: [0] times in last [7] seconds.
+Waiting to reconnect...
+Connected to target 169.254.11.118 on port 50005 on local IP 169.254.1.1.
+You can get the target MAC address by running .kdtargetmac command.
